@@ -1,6 +1,11 @@
 # Debatt-AI Model Lab
 
-An open research workspace for experiments with open-weight language models: inference, evaluation, training, and fine-tuning.
+An open research workspace for experiments with open-weight language models: inference, evaluation, training, and fine-tuning, alongside research into alternative computational architectures.
+
+## Primary research areas
+
+- Open-weight language models: evaluation, inference, training, fine-tuning and development of Debatt-AI model 1.0.
+- **[Neuromorphic AI & MatMul-Free Computing](docs/neuromorphic-matmul-free.md)**: simulation of spiking neural networks, reduced-multiplication operators, alternative language-model architectures and hardware/software co-design. Start on ordinary CPU/GPU resources using open software and compare against conventional baselines. This research track has its own roadmap and evidence requirements; no specialized neuromorphic chip is needed for the initial experiments.
 
 ## First experiment: SmolLM3 smoke test
 
