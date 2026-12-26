@@ -1,0 +1,10 @@
+# CPU-only stack for the neuromorphic and MatMul-free track. Python 3.11.
+# Kept apart from requirements.txt, so CI and the Kaggle pipelines are unaffected.
+torch @ https://download.pytorch.org/whl/cpu/torch-2.6.0%2Bcpu-cp311-cp311-linux_x86_64.whl
+torchaudio @ https://download.pytorch.org/whl/cpu/torchaudio-2.6.0%2Bcpu-cp311-cp311-linux_x86_64.whl
+snntorch==1.0.0
+nir==1.0.8
+nirtorch==2.6
+neurobench==2.4.0
+scikit-learn==1.9.1
+pytest==8.4.1
