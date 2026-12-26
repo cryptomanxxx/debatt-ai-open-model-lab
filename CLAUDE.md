@@ -35,6 +35,10 @@ Never call a smoke test a benchmark. Never train or tune on the frozen test set.
 - Keep conclusions within what was tested, and list the limitations.
 - Correct earlier mistakes openly instead of quietly rewriting results.
 
+## Tools and data
+
+Read [docs/tools.md](docs/tools.md) before setting up. It lists the tools that work here, the data sources that can be reached, and the known pitfalls. Correct it when something in it turns out to be wrong.
+
 ## Layout
 
 Put each experiment in `experiments/YYYY-MM-DD-short-name/` with a `README.md` covering question, hypothesis, method, results, limitations and next step. Existing pipelines keep their current layout. Write everything in English. Keep secrets, personal data and large files out of Git.
