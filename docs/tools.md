@@ -30,3 +30,5 @@ CI does not install this stack. Run an experiment's tests locally, and have test
 ## Language models
 
 GPU runs go through the Kaggle workflows, described in [kaggle-automation.md](kaggle-automation.md). They use the owner's free quota: at most one per session, as [CLAUDE.md](../CLAUDE.md) states.
+
+Hugging Face can also be reached from the agent's own session, so small open models can be run on CPU there. Check the licence, pin the full commit in the experiment's settings, and keep weights out of Git. Gated models need an account and are not set up.
