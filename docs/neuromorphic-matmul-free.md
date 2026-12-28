@@ -1,6 +1,6 @@
 # Neuromorphic AI & MatMul-Free Computing
 
-Status: primary research track, effective upon owner approval and merge. No experiments have been run and no hardware access or agent activation is implied.
+Status: primary research track, effective upon owner approval and merge. SNN-001 has been run; MMF-001 is open. No hardware access or agent activation is implied.
 
 ## Research question
 
@@ -45,10 +45,10 @@ Use the [Open Neuromorphic Software Guide](https://open-neuromorphic.org/neuromo
 
 Choose tools for the question rather than installing the entire catalog. Verify exact upstream revision, license, documented compatibility, and data rights before importing or running code. Pin experiment dependencies independently; do not upgrade the existing model lab pipelines just to add an exploratory simulator.
 
-## First suggested experiments (not executed)
+## First suggested experiments
 
-1. **SNN-001: CPU ANN versus SNN pilot.** Build a deterministic, small, public or synthetic temporal classification task with separate train/validation/test data. Compare a dense ANN baseline and a leaky integrate-and-fire network with matched input/output information and a comparable parameter or training budget. Sweep a short, preregistered set of time-step counts; measure held-out accuracy, spike activity, dense versus effective synaptic operations, memory and CPU runtime. Hypothesis: a sparse SNN may reduce effective operations at comparable accuracy. Predeclare a task-specific acceptable quality margin before inspecting test results (for example 2 percentage points of accuracy); an inconclusive interval is not evidence of equivalence.
-2. **MMF-001: Ternary accumulation verification.** Compare an integer-valued dense reference with signed additions and zero-skipping on small fixed and seeded test vectors. Require exact agreement within declared numeric bounds; test zero, positive and negative weights and documented shape constraints. Count additions/subtractions and skipped weights separately from the dense reference MAC count. Then profile the software implementation; operation counts alone do not demonstrate faster runtime or lower energy.
+1. **SNN-001: CPU ANN versus SNN pilot.** Status: done 2026-12-28, hypothesis not supported ([report](../experiments/2026-12-28-snn-001-ann-vs-snn/README.md)). Build a deterministic, small, public or synthetic temporal classification task with separate train/validation/test data. Compare a dense ANN baseline and a leaky integrate-and-fire network with matched input/output information and a comparable parameter or training budget. Sweep a short, preregistered set of time-step counts; measure held-out accuracy, spike activity, dense versus effective synaptic operations, memory and CPU runtime. Hypothesis: a sparse SNN may reduce effective operations at comparable accuracy. Predeclare a task-specific acceptable quality margin before inspecting test results (for example 2 percentage points of accuracy); an inconclusive interval is not evidence of equivalence.
+2. **MMF-001: Ternary accumulation verification.** Status: open. Compare an integer-valued dense reference with signed additions and zero-skipping on small fixed and seeded test vectors. Require exact agreement within declared numeric bounds; test zero, positive and negative weights and documented shape constraints. Count additions/subtractions and skipped weights separately from the dense reference MAC count. Then profile the software implementation; operation counts alone do not demonstrate faster runtime or lower energy.
 
 Start with whichever feasible experiment can be completed in one session; no external credentials, paid compute or dedicated neuromorphic hardware are needed for these initial tasks. Commit a runnable script, focused tests and a report only after the actual run; do not prefill a result.
 

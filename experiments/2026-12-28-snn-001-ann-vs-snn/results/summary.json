@@ -1,0 +1,372 @@
+{
+ "verdict": "not supported",
+ "networks": {
+  "mlp": {
+   "accuracy": 0.9790762381747357,
+   "accuracy_per_seed": [
+    0.9816360601001669,
+    0.9771841958820257,
+    0.9782971619365609,
+    0.9788536449638287,
+    0.9794101279910963
+   ],
+   "operations": 4403.270562047857,
+   "dense_macs": 18512,
+   "activity": 0.04164920784533024
+  },
+  "gru": {
+   "accuracy": 0.9699499165275458,
+   "accuracy_per_seed": [
+    0.9710628825820813,
+    0.9693934335002783,
+    0.9721758486366165,
+    0.9705063995548135,
+    0.9666110183639399
+   ],
+   "operations": 119797.14357262103,
+   "dense_macs": 142642,
+   "activity": 0.0
+  },
+  "snn_k1": {
+   "accuracy": 0.8987200890372844,
+   "accuracy_per_seed": [
+    0.8987200890372844,
+    0.9037284362826934,
+    0.894268224819143,
+    0.8981636060100167,
+    0.8987200890372844
+   ],
+   "operations": 22866.656204785755,
+   "dense_macs": 149504,
+   "neuron_updates": 1024,
+   "activity": 0.16384916126728058,
+   "spikes": 167.7815411376953
+  },
+  "snn_k2": {
+   "accuracy": 0.9008347245409016,
+   "accuracy_per_seed": [
+    0.897607122982749,
+    0.8998330550918197,
+    0.894268224819143,
+    0.902615470228158,
+    0.9098497495826378
+   ],
+   "operations": 44897.252977184195,
+   "dense_macs": 299008,
+   "neuron_updates": 2048,
+   "activity": 0.1580505898594856,
+   "spikes": 323.68760803222654
+  },
+  "snn_k4": {
+   "accuracy": 0.7348914858096827,
+   "accuracy_per_seed": [
+    0.6989426822481914,
+    0.7479131886477463,
+    0.7506956037840846,
+    0.7345575959933222,
+    0.7423483583750695
+   ],
+   "operations": 101790.9491374513,
+   "dense_macs": 598016,
+   "neuron_updates": 4096,
+   "activity": 0.17894545584917068,
+   "spikes": 732.9605871582031
+  },
+  "linear": {
+   "accuracy": 0.9632721202003339,
+   "accuracy_per_seed": [
+    0.9632721202003339
+   ],
+   "operations": 326.8558708959377,
+   "dense_macs": 640
+  }
+ },
+ "comparisons": {
+  "snn_k1 vs mlp": {
+   "difference": -0.08035614913745126,
+   "difference_bounds": [
+    -0.09215358931552588,
+    -0.06851975514746797
+   ],
+   "ratio": 5.193107233036121,
+   "ratio_bounds": [
+    5.007904042350392,
+    5.3829602639089815
+   ]
+  },
+  "snn_k2 vs mlp": {
+   "difference": -0.07824151363383414,
+   "difference_bounds": [
+    -0.09126321647189761,
+    -0.06566499721758487
+   ],
+   "ratio": 10.196342092661128,
+   "ratio_bounds": [
+    9.809915334562872,
+    10.565045807268659
+   ]
+  },
+  "snn_k4 vs mlp": {
+   "difference": -0.24418475236505288,
+   "difference_bounds": [
+    -0.271825264329438,
+    -0.22055091819699496
+   ],
+   "ratio": 23.117123443377672,
+   "ratio_bounds": [
+    21.63249818562271,
+    24.880022702937104
+   ]
+  },
+  "snn_k1 vs gru": {
+   "difference": -0.07122982749026152,
+   "difference_bounds": [
+    -0.08324986087924319,
+    -0.05954368391764051
+   ],
+   "ratio": 0.1908781421897926,
+   "ratio_bounds": [
+    0.18495596402901385,
+    0.1968996728882507
+   ]
+  },
+  "snn_k2 vs gru": {
+   "difference": -0.0691151919866444,
+   "difference_bounds": [
+    -0.08202559821925431,
+    -0.05572064552031159
+   ],
+   "ratio": 0.3747773247194953,
+   "ratio_bounds": [
+    0.36319180698833464,
+    0.38603445889348437
+   ]
+  },
+  "snn_k4 vs gru": {
+   "difference": -0.23505843071786314,
+   "difference_bounds": [
+    -0.2625486922648859,
+    -0.21202003338898165
+   ],
+   "ratio": 0.8496942923830703,
+   "ratio_bounds": [
+    0.799204135269447,
+    0.9106168166764823
+   ]
+  }
+ },
+ "spike_budget_to_match_mlp": {
+  "input_operations": 4183.755147468002,
+  "spikes": 1.5906914099989502
+ },
+ "validation_means": [
+  {
+   "network": "gru",
+   "rate": 0.001,
+   "penalty": 0.0,
+   "accuracy": 0.9583333333333334,
+   "operations": 119808.5125,
+   "activity": 0.0
+  },
+  {
+   "network": "gru",
+   "rate": 0.005,
+   "penalty": 0.0,
+   "accuracy": 0.975,
+   "operations": 119808.5125,
+   "activity": 0.0
+  },
+  {
+   "network": "mlp",
+   "rate": 0.001,
+   "penalty": 0.0,
+   "accuracy": 0.9666666666666668,
+   "operations": 13090.0,
+   "activity": 1.1746979236602784
+  },
+  {
+   "network": "mlp",
+   "rate": 0.001,
+   "penalty": 0.1,
+   "accuracy": 0.96875,
+   "operations": 10151.073611111111,
+   "activity": 0.3920681893825531
+  },
+  {
+   "network": "mlp",
+   "rate": 0.001,
+   "penalty": 1.0,
+   "accuracy": 0.9777777777777779,
+   "operations": 5656.320833333333,
+   "activity": 0.09070387631654739
+  },
+  {
+   "network": "mlp",
+   "rate": 0.005,
+   "penalty": 0.0,
+   "accuracy": 0.9666666666666668,
+   "operations": 11497.541666666666,
+   "activity": 1.1985880136489868
+  },
+  {
+   "network": "mlp",
+   "rate": 0.005,
+   "penalty": 0.1,
+   "accuracy": 0.9756944444444444,
+   "operations": 6349.844444444444,
+   "activity": 0.15772339701652527
+  },
+  {
+   "network": "mlp",
+   "rate": 0.005,
+   "penalty": 1.0,
+   "accuracy": 0.9756944444444444,
+   "operations": 4036.515277777778,
+   "activity": 0.027616329863667487
+  },
+  {
+   "network": "snn_k1",
+   "rate": 0.001,
+   "penalty": 0.0,
+   "accuracy": 0.8652777777777778,
+   "operations": 37374.10277777778,
+   "activity": 0.2912122905254364
+  },
+  {
+   "network": "snn_k1",
+   "rate": 0.001,
+   "penalty": 0.1,
+   "accuracy": 0.8625,
+   "operations": 33954.13055555556,
+   "activity": 0.26170111894607545
+  },
+  {
+   "network": "snn_k1",
+   "rate": 0.001,
+   "penalty": 1.0,
+   "accuracy": 0.8354166666666666,
+   "operations": 18855.6125,
+   "activity": 0.12835625410079957
+  },
+  {
+   "network": "snn_k1",
+   "rate": 0.005,
+   "penalty": 0.0,
+   "accuracy": 0.8895833333333334,
+   "operations": 30369.019444444442,
+   "activity": 0.23455268144607544
+  },
+  {
+   "network": "snn_k1",
+   "rate": 0.005,
+   "penalty": 0.1,
+   "accuracy": 0.8944444444444445,
+   "operations": 26510.206944444442,
+   "activity": 0.19721204936504363
+  },
+  {
+   "network": "snn_k1",
+   "rate": 0.005,
+   "penalty": 1.0,
+   "accuracy": 0.8909722222222223,
+   "operations": 14877.119444444445,
+   "activity": 0.08844265341758728
+  },
+  {
+   "network": "snn_k2",
+   "rate": 0.001,
+   "penalty": 0.0,
+   "accuracy": 0.8680555555555556,
+   "operations": 81461.24583333333,
+   "activity": 0.3004384398460388
+  },
+  {
+   "network": "snn_k2",
+   "rate": 0.001,
+   "penalty": 0.1,
+   "accuracy": 0.8625,
+   "operations": 76616.9375,
+   "activity": 0.28144769072532655
+  },
+  {
+   "network": "snn_k2",
+   "rate": 0.001,
+   "penalty": 1.0,
+   "accuracy": 0.8590277777777778,
+   "operations": 50272.47083333334,
+   "activity": 0.17597351372241973
+  },
+  {
+   "network": "snn_k2",
+   "rate": 0.005,
+   "penalty": 0.0,
+   "accuracy": 0.888888888888889,
+   "operations": 60737.851388888885,
+   "activity": 0.22154439687728883
+  },
+  {
+   "network": "snn_k2",
+   "rate": 0.005,
+   "penalty": 0.1,
+   "accuracy": 0.8972222222222221,
+   "operations": 54400.94444444444,
+   "activity": 0.19622667133808136
+  },
+  {
+   "network": "snn_k2",
+   "rate": 0.005,
+   "penalty": 1.0,
+   "accuracy": 0.8951388888888889,
+   "operations": 32252.019444444442,
+   "activity": 0.10657213032245635
+  },
+  {
+   "network": "snn_k4",
+   "rate": 0.001,
+   "penalty": 0.0,
+   "accuracy": 0.7437499999999999,
+   "operations": 143098.96944444446,
+   "activity": 0.256155401468277
+  },
+  {
+   "network": "snn_k4",
+   "rate": 0.001,
+   "penalty": 0.1,
+   "accuracy": 0.8069444444444445,
+   "operations": 148310.42083333334,
+   "activity": 0.26518062353134153
+  },
+  {
+   "network": "snn_k4",
+   "rate": 0.001,
+   "penalty": 1.0,
+   "accuracy": 0.8097222222222223,
+   "operations": 112664.88055555554,
+   "activity": 0.19880405068397522
+  },
+  {
+   "network": "snn_k4",
+   "rate": 0.005,
+   "penalty": 0.0,
+   "accuracy": 0.7118055555555556,
+   "operations": 95822.04444444444,
+   "activity": 0.16866319477558137
+  },
+  {
+   "network": "snn_k4",
+   "rate": 0.005,
+   "penalty": 0.1,
+   "accuracy": 0.7097222222222221,
+   "operations": 104220.56666666668,
+   "activity": 0.18365749716758728
+  },
+  {
+   "network": "snn_k4",
+   "rate": 0.005,
+   "penalty": 1.0,
+   "accuracy": 0.7145833333333333,
+   "operations": 67772.65277777778,
+   "activity": 0.11663920134305954
+  }
+ ]
+}

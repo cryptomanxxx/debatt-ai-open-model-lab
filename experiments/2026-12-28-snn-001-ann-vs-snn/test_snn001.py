@@ -98,3 +98,9 @@ def test_verdict_rule():
     assert analyse.verdict([good, slow]) == "supported"
     assert analyse.verdict([worse, slow]) == "not supported"
     assert analyse.verdict([unclear, slow]) == "inconclusive"
+
+
+def test_spike_budget_is_the_break_even_point():
+    budget = analyse.spike_budget(mlp_operations=5380, linear_operations=300)
+    assert budget["input_operations"] == 30 * 128
+    assert budget["input_operations"] + budget["spikes"] * 138 == pytest.approx(5380)

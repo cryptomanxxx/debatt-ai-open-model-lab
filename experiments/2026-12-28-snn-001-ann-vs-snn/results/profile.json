@@ -1,0 +1,98 @@
+{
+ "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+ "networks": {
+  "mlp": {
+   "batch_1_ms": {
+    "q25": 0.0616,
+    "median": 0.0648,
+    "q75": 0.0715
+   },
+   "batch_360_ms": {
+    "q25": 0.3764,
+    "median": 0.4027,
+    "q75": 0.439
+   },
+   "operators": {
+    "aten::linear": 3,
+    "aten::addmm": 3
+   },
+   "parameter_bytes": 74920
+  },
+  "gru": {
+   "batch_1_ms": {
+    "q25": 0.2178,
+    "median": 0.2362,
+    "q75": 0.2595
+   },
+   "batch_360_ms": {
+    "q25": 3.182,
+    "median": 3.2132,
+    "q75": 3.3253
+   },
+   "operators": {
+    "aten::gru": 1,
+    "aten::linear": 10,
+    "aten::addmm": 10
+   },
+   "parameter_bytes": 75668
+  },
+  "snn_k1": {
+   "batch_1_ms": {
+    "q25": 1.3592,
+    "median": 1.3884,
+    "q75": 1.4274
+   },
+   "batch_360_ms": {
+    "q25": 5.6986,
+    "median": 5.8288,
+    "q75": 6.0075
+   },
+   "operators": {
+    "aten::linear": 17,
+    "aten::addmm": 9,
+    "aten::matmul": 8,
+    "aten::mm": 8
+   },
+   "parameter_bytes": 75308
+  },
+  "snn_k2": {
+   "batch_1_ms": {
+    "q25": 2.5259,
+    "median": 2.5674,
+    "q75": 2.6195
+   },
+   "batch_360_ms": {
+    "q25": 11.2811,
+    "median": 11.5011,
+    "q75": 12.1025
+   },
+   "operators": {
+    "aten::linear": 25,
+    "aten::addmm": 9,
+    "aten::matmul": 16,
+    "aten::mm": 16
+   },
+   "parameter_bytes": 75308
+  },
+  "snn_k4": {
+   "batch_1_ms": {
+    "q25": 4.7887,
+    "median": 4.9215,
+    "q75": 5.5188
+   },
+   "batch_360_ms": {
+    "q25": 21.9691,
+    "median": 29.595,
+    "q75": 31.0592
+   },
+   "operators": {
+    "aten::linear": 41,
+    "aten::addmm": 9,
+    "aten::matmul": 32,
+    "aten::mm": 32
+   },
+   "parameter_bytes": 75308
+  }
+ },
+ "process_peak_rss_mb": 349
+}

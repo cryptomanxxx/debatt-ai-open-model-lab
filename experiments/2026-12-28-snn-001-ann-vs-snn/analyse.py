@@ -33,6 +33,25 @@ def verdict(comparisons):
     return "inconclusive"
 
 
+def mean(values):
+    return sum(values) / len(values)
+
+
+def spike_budget(mlp_operations, linear_operations):
+    """Spikes per image the SNN could afford and still match the MLP, given its unavoidable input cost."""
+    hidden = build("snn_k1").hidden
+    input_operations = linear_operations / 10 * hidden  # the linear model spends 10 per nonzero pixel
+    return dict(input_operations=input_operations,
+                spikes=(mlp_operations - input_operations) / (hidden + 10))
+
+
+def tuning_table(trials):
+    keys = sorted({(t["network"], t["rate"], t["penalty"]) for t in trials})
+    return [dict(network=n, rate=r, penalty=p,
+                 **{field: mean([t[field] for t in trials if (t["network"], t["rate"], t["penalty"]) == (n, r, p)])
+                    for field in ("accuracy", "operations", "activity")}) for n, r, p in keys]
+
+
 def main():
     data = np.load(OUT / "test_outputs.npz")
     correct = {n: (data[f"{n}_predicted"] == data["labels"]).astype(float) for n in (*NETWORKS, "linear")}
@@ -45,6 +64,12 @@ def main():
                               dense_macs=640 if name == "linear" else build(name).dense_macs())
         if name in STEP_COUNTS:
             networks[name]["neuron_updates"] = build(name).neuron_updates()
+    runs = json.loads((OUT / "runs.json").read_text())["runs"]
+    for name in NETWORKS:
+        own = [r for r in runs if r["network"] == name]
+        networks[name]["activity"] = mean([r["activity"] for r in own])
+        if name in STEP_COUNTS:
+            networks[name]["spikes"] = networks[name]["activity"] * networks[name]["neuron_updates"]
     rng = np.random.default_rng(0)
     comparisons = {}
     for baseline in ("mlp", "gru"):
@@ -54,7 +79,10 @@ def main():
                 difference=correct[name].mean() - correct[baseline].mean(), difference_bounds=bounds[0],
                 ratio=operations[name].mean() / operations[baseline].mean(), ratio_bounds=bounds[1])
     result = dict(verdict=verdict([comparisons[f"{n} vs mlp"] for n in STEP_COUNTS]),
-                  networks=networks, comparisons=comparisons)
+                  networks=networks, comparisons=comparisons,
+                  spike_budget_to_match_mlp=spike_budget(networks["mlp"]["operations"],
+                                                         networks["linear"]["operations"]),
+                  validation_means=tuning_table(json.loads((OUT / "tuning.json").read_text())))
     (OUT / "summary.json").write_text(json.dumps(result, indent=1) + "\n")
     print(json.dumps(result, indent=1))
 
