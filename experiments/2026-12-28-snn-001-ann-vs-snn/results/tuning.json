@@ -1,0 +1,1172 @@
+[
+ {
+  "network": "snn_k4",
+  "fold": 0,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 0.26388466358184814,
+  "accuracy": 0.7326388888888888,
+  "operations": 147661.60416666666
+ },
+ {
+  "network": "snn_k4",
+  "fold": 0,
+  "rate": 0.001,
+  "penalty": 0.1,
+  "activity": 0.2661844789981842,
+  "accuracy": 0.8229166666666666,
+  "operations": 148610.02777777778
+ },
+ {
+  "network": "snn_k4",
+  "fold": 0,
+  "rate": 0.001,
+  "penalty": 1.0,
+  "activity": 0.20874108374118805,
+  "accuracy": 0.8263888888888888,
+  "operations": 117739.36805555556
+ },
+ {
+  "network": "snn_k4",
+  "fold": 0,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 0.14861637353897095,
+  "accuracy": 0.8229166666666666,
+  "operations": 85045.54861111111
+ },
+ {
+  "network": "snn_k4",
+  "fold": 0,
+  "rate": 0.005,
+  "penalty": 0.1,
+  "activity": 0.17973072826862335,
+  "accuracy": 0.7256944444444444,
+  "operations": 102258.21527777778
+ },
+ {
+  "network": "snn_k4",
+  "fold": 0,
+  "rate": 0.005,
+  "penalty": 1.0,
+  "activity": 0.1259138286113739,
+  "accuracy": 0.6979166666666666,
+  "operations": 72773.875
+ },
+ {
+  "network": "snn_k4",
+  "fold": 1,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 0.23934343457221985,
+  "accuracy": 0.7013888888888888,
+  "operations": 133537.72916666666
+ },
+ {
+  "network": "snn_k4",
+  "fold": 1,
+  "rate": 0.001,
+  "penalty": 0.1,
+  "activity": 0.2541588544845581,
+  "accuracy": 0.7881944444444444,
+  "operations": 142501.45833333334
+ },
+ {
+  "network": "snn_k4",
+  "fold": 1,
+  "rate": 0.001,
+  "penalty": 1.0,
+  "activity": 0.1715427041053772,
+  "accuracy": 0.7534722222222222,
+  "operations": 98183.27777777778
+ },
+ {
+  "network": "snn_k4",
+  "fold": 1,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 0.15129682421684265,
+  "accuracy": 0.7291666666666666,
+  "operations": 85977.5625
+ },
+ {
+  "network": "snn_k4",
+  "fold": 1,
+  "rate": 0.005,
+  "penalty": 0.1,
+  "activity": 0.1726142019033432,
+  "accuracy": 0.7847222222222222,
+  "operations": 98657.38888888889
+ },
+ {
+  "network": "snn_k4",
+  "fold": 1,
+  "rate": 0.005,
+  "penalty": 1.0,
+  "activity": 0.13596343994140625,
+  "accuracy": 0.7569444444444444,
+  "operations": 78670.84027777778
+ },
+ {
+  "network": "snn_k4",
+  "fold": 2,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 0.25596365332603455,
+  "accuracy": 0.6666666666666666,
+  "operations": 143009.60416666666
+ },
+ {
+  "network": "snn_k4",
+  "fold": 2,
+  "rate": 0.001,
+  "penalty": 0.1,
+  "activity": 0.26461198925971985,
+  "accuracy": 0.7916666666666666,
+  "operations": 147759.84027777778
+ },
+ {
+  "network": "snn_k4",
+  "fold": 2,
+  "rate": 0.001,
+  "penalty": 1.0,
+  "activity": 0.2003156840801239,
+  "accuracy": 0.7986111111111112,
+  "operations": 113194.26388888889
+ },
+ {
+  "network": "snn_k4",
+  "fold": 2,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 0.13400691747665405,
+  "accuracy": 0.7430555555555556,
+  "operations": 77478.70138888889
+ },
+ {
+  "network": "snn_k4",
+  "fold": 2,
+  "rate": 0.005,
+  "penalty": 0.1,
+  "activity": 0.1725701242685318,
+  "accuracy": 0.5972222222222222,
+  "operations": 98041.80555555556
+ },
+ {
+  "network": "snn_k4",
+  "fold": 2,
+  "rate": 0.005,
+  "penalty": 1.0,
+  "activity": 0.12997521460056305,
+  "accuracy": 0.7951388888888888,
+  "operations": 75288.67361111111
+ },
+ {
+  "network": "snn_k4",
+  "fold": 3,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 0.26265206933021545,
+  "accuracy": 0.7916666666666666,
+  "operations": 146919.5625
+ },
+ {
+  "network": "snn_k4",
+  "fold": 3,
+  "rate": 0.001,
+  "penalty": 0.1,
+  "activity": 0.28987544775009155,
+  "accuracy": 0.8090277777777778,
+  "operations": 161958.1875
+ },
+ {
+  "network": "snn_k4",
+  "fold": 3,
+  "rate": 0.001,
+  "penalty": 1.0,
+  "activity": 0.21629248559474945,
+  "accuracy": 0.7986111111111112,
+  "operations": 122274.89583333333
+ },
+ {
+  "network": "snn_k4",
+  "fold": 3,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 0.2032267302274704,
+  "accuracy": 0.4756944444444444,
+  "operations": 114951.27777777778
+ },
+ {
+  "network": "snn_k4",
+  "fold": 3,
+  "rate": 0.005,
+  "penalty": 0.1,
+  "activity": 0.17159271240234375,
+  "accuracy": 0.7604166666666666,
+  "operations": 97313.32638888889
+ },
+ {
+  "network": "snn_k4",
+  "fold": 3,
+  "rate": 0.005,
+  "penalty": 1.0,
+  "activity": 0.07996877282857895,
+  "accuracy": 0.5381944444444444,
+  "operations": 48186.631944444445
+ },
+ {
+  "network": "snn_k4",
+  "fold": 4,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 0.2589331865310669,
+  "accuracy": 0.8263888888888888,
+  "operations": 144366.34722222222
+ },
+ {
+  "network": "snn_k4",
+  "fold": 4,
+  "rate": 0.001,
+  "penalty": 0.1,
+  "activity": 0.25107234716415405,
+  "accuracy": 0.8229166666666666,
+  "operations": 140722.59027777778
+ },
+ {
+  "network": "snn_k4",
+  "fold": 4,
+  "rate": 0.001,
+  "penalty": 1.0,
+  "activity": 0.1971282958984375,
+  "accuracy": 0.8715277777777778,
+  "operations": 111932.59722222222
+ },
+ {
+  "network": "snn_k4",
+  "fold": 4,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 0.20616912841796875,
+  "accuracy": 0.7881944444444444,
+  "operations": 115657.13194444444
+ },
+ {
+  "network": "snn_k4",
+  "fold": 4,
+  "rate": 0.005,
+  "penalty": 0.1,
+  "activity": 0.2217797189950943,
+  "accuracy": 0.6805555555555556,
+  "operations": 124832.09722222222
+ },
+ {
+  "network": "snn_k4",
+  "fold": 4,
+  "rate": 0.005,
+  "penalty": 1.0,
+  "activity": 0.11137475073337555,
+  "accuracy": 0.7847222222222222,
+  "operations": 63943.243055555555
+ },
+ {
+  "network": "snn_k2",
+  "fold": 0,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 0.3136342465877533,
+  "accuracy": 0.8819444444444444,
+  "operations": 85001.89583333333
+ },
+ {
+  "network": "snn_k2",
+  "fold": 0,
+  "rate": 0.001,
+  "penalty": 0.1,
+  "activity": 0.2999776303768158,
+  "accuracy": 0.8854166666666666,
+  "operations": 81585.76388888889
+ },
+ {
+  "network": "snn_k2",
+  "fold": 0,
+  "rate": 0.001,
+  "penalty": 1.0,
+  "activity": 0.1761423796415329,
+  "accuracy": 0.8680555555555556,
+  "operations": 50358.0625
+ },
+ {
+  "network": "snn_k2",
+  "fold": 0,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 0.2244669646024704,
+  "accuracy": 0.8715277777777778,
+  "operations": 61491.305555555555
+ },
+ {
+  "network": "snn_k2",
+  "fold": 0,
+  "rate": 0.005,
+  "penalty": 0.1,
+  "activity": 0.1939052939414978,
+  "accuracy": 0.9131944444444444,
+  "operations": 53895.180555555555
+ },
+ {
+  "network": "snn_k2",
+  "fold": 0,
+  "rate": 0.005,
+  "penalty": 1.0,
+  "activity": 0.1056315079331398,
+  "accuracy": 0.8958333333333334,
+  "operations": 31979.777777777777
+ },
+ {
+  "network": "snn_k2",
+  "fold": 1,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 0.3054538369178772,
+  "accuracy": 0.84375,
+  "operations": 82854.36111111111
+ },
+ {
+  "network": "snn_k2",
+  "fold": 1,
+  "rate": 0.001,
+  "penalty": 0.1,
+  "activity": 0.2719234824180603,
+  "accuracy": 0.8055555555555556,
+  "operations": 74070.77083333333
+ },
+ {
+  "network": "snn_k2",
+  "fold": 1,
+  "rate": 0.001,
+  "penalty": 1.0,
+  "activity": 0.1730109304189682,
+  "accuracy": 0.8194444444444444,
+  "operations": 49565.930555555555
+ },
+ {
+  "network": "snn_k2",
+  "fold": 1,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 0.2329338937997818,
+  "accuracy": 0.875,
+  "operations": 63787.375
+ },
+ {
+  "network": "snn_k2",
+  "fold": 1,
+  "rate": 0.005,
+  "penalty": 0.1,
+  "activity": 0.1790025532245636,
+  "accuracy": 0.8576388888888888,
+  "operations": 49754.86111111111
+ },
+ {
+  "network": "snn_k2",
+  "fold": 1,
+  "rate": 0.005,
+  "penalty": 1.0,
+  "activity": 0.1141560897231102,
+  "accuracy": 0.8611111111111112,
+  "operations": 34132.583333333336
+ },
+ {
+  "network": "snn_k2",
+  "fold": 2,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 0.2937181293964386,
+  "accuracy": 0.875,
+  "operations": 79744.68055555556
+ },
+ {
+  "network": "snn_k2",
+  "fold": 2,
+  "rate": 0.001,
+  "penalty": 0.1,
+  "activity": 0.2819417417049408,
+  "accuracy": 0.8819444444444444,
+  "operations": 76915.5
+ },
+ {
+  "network": "snn_k2",
+  "fold": 2,
+  "rate": 0.001,
+  "penalty": 1.0,
+  "activity": 0.1785312294960022,
+  "accuracy": 0.8611111111111112,
+  "operations": 50952.319444444445
+ },
+ {
+  "network": "snn_k2",
+  "fold": 2,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 0.2071262001991272,
+  "accuracy": 0.8645833333333334,
+  "operations": 56929.944444444445
+ },
+ {
+  "network": "snn_k2",
+  "fold": 2,
+  "rate": 0.005,
+  "penalty": 0.1,
+  "activity": 0.2024858295917511,
+  "accuracy": 0.8958333333333334,
+  "operations": 56025.131944444445
+ },
+ {
+  "network": "snn_k2",
+  "fold": 2,
+  "rate": 0.005,
+  "penalty": 1.0,
+  "activity": 0.1077999547123909,
+  "accuracy": 0.8958333333333334,
+  "operations": 32722.409722222223
+ },
+ {
+  "network": "snn_k2",
+  "fold": 3,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 0.2948320209980011,
+  "accuracy": 0.8611111111111112,
+  "operations": 79911.04861111111
+ },
+ {
+  "network": "snn_k2",
+  "fold": 3,
+  "rate": 0.001,
+  "penalty": 0.1,
+  "activity": 0.2707129716873169,
+  "accuracy": 0.8472222222222222,
+  "operations": 73587.3125
+ },
+ {
+  "network": "snn_k2",
+  "fold": 3,
+  "rate": 0.001,
+  "penalty": 1.0,
+  "activity": 0.1794314980506897,
+  "accuracy": 0.875,
+  "operations": 50967.645833333336
+ },
+ {
+  "network": "snn_k2",
+  "fold": 3,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 0.2316843718290329,
+  "accuracy": 0.9097222222222222,
+  "operations": 63436.006944444445
+ },
+ {
+  "network": "snn_k2",
+  "fold": 3,
+  "rate": 0.005,
+  "penalty": 0.1,
+  "activity": 0.2009938508272171,
+  "accuracy": 0.9027777777777778,
+  "operations": 55588.79861111111
+ },
+ {
+  "network": "snn_k2",
+  "fold": 3,
+  "rate": 0.005,
+  "penalty": 1.0,
+  "activity": 0.1085832417011261,
+  "accuracy": 0.9166666666666666,
+  "operations": 32640.67361111111
+ },
+ {
+  "network": "snn_k2",
+  "fold": 4,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 0.2945539653301239,
+  "accuracy": 0.8784722222222222,
+  "operations": 79794.24305555556
+ },
+ {
+  "network": "snn_k2",
+  "fold": 4,
+  "rate": 0.001,
+  "penalty": 0.1,
+  "activity": 0.2826826274394989,
+  "accuracy": 0.8923611111111112,
+  "operations": 76925.34027777778
+ },
+ {
+  "network": "snn_k2",
+  "fold": 4,
+  "rate": 0.001,
+  "penalty": 1.0,
+  "activity": 0.1727515310049057,
+  "accuracy": 0.8715277777777778,
+  "operations": 49518.395833333336
+ },
+ {
+  "network": "snn_k2",
+  "fold": 4,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 0.2115105539560318,
+  "accuracy": 0.9236111111111112,
+  "operations": 58044.625
+ },
+ {
+  "network": "snn_k2",
+  "fold": 4,
+  "rate": 0.005,
+  "penalty": 0.1,
+  "activity": 0.2047458291053772,
+  "accuracy": 0.9166666666666666,
+  "operations": 56740.75
+ },
+ {
+  "network": "snn_k2",
+  "fold": 4,
+  "rate": 0.005,
+  "penalty": 1.0,
+  "activity": 0.0966898575425148,
+  "accuracy": 0.90625,
+  "operations": 29784.652777777777
+ },
+ {
+  "network": "snn_k1",
+  "fold": 0,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 0.2866956889629364,
+  "accuracy": 0.8645833333333334,
+  "operations": 36749.541666666664
+ },
+ {
+  "network": "snn_k1",
+  "fold": 0,
+  "rate": 0.001,
+  "penalty": 0.1,
+  "activity": 0.2587788999080658,
+  "accuracy": 0.84375,
+  "operations": 33672.118055555555
+ },
+ {
+  "network": "snn_k1",
+  "fold": 0,
+  "rate": 0.001,
+  "penalty": 1.0,
+  "activity": 0.1295708566904068,
+  "accuracy": 0.8368055555555556,
+  "operations": 19002.36111111111
+ },
+ {
+  "network": "snn_k1",
+  "fold": 0,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 0.2282172292470932,
+  "accuracy": 0.9097222222222222,
+  "operations": 29687.61111111111
+ },
+ {
+  "network": "snn_k1",
+  "fold": 0,
+  "rate": 0.005,
+  "penalty": 0.1,
+  "activity": 0.1863742470741272,
+  "accuracy": 0.8611111111111112,
+  "operations": 25184.027777777777
+ },
+ {
+  "network": "snn_k1",
+  "fold": 0,
+  "rate": 0.005,
+  "penalty": 1.0,
+  "activity": 0.0916748046875,
+  "accuracy": 0.8819444444444444,
+  "operations": 15135.638888888889
+ },
+ {
+  "network": "snn_k1",
+  "fold": 1,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 0.2958611249923706,
+  "accuracy": 0.8541666666666666,
+  "operations": 38078.0625
+ },
+ {
+  "network": "snn_k1",
+  "fold": 1,
+  "rate": 0.001,
+  "penalty": 0.1,
+  "activity": 0.2605760395526886,
+  "accuracy": 0.8263888888888888,
+  "operations": 33799.40972222222
+ },
+ {
+  "network": "snn_k1",
+  "fold": 1,
+  "rate": 0.001,
+  "penalty": 1.0,
+  "activity": 0.1258748322725296,
+  "accuracy": 0.8263888888888888,
+  "operations": 18421.847222222223
+ },
+ {
+  "network": "snn_k1",
+  "fold": 1,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 0.2241380512714386,
+  "accuracy": 0.8611111111111112,
+  "operations": 29289.840277777777
+ },
+ {
+  "network": "snn_k1",
+  "fold": 1,
+  "rate": 0.005,
+  "penalty": 0.1,
+  "activity": 0.1956651508808136,
+  "accuracy": 0.9027777777777778,
+  "operations": 26206.277777777777
+ },
+ {
+  "network": "snn_k1",
+  "fold": 1,
+  "rate": 0.005,
+  "penalty": 1.0,
+  "activity": 0.0886874720454216,
+  "accuracy": 0.8819444444444444,
+  "operations": 14953.9375
+ },
+ {
+  "network": "snn_k1",
+  "fold": 2,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 0.295867919921875,
+  "accuracy": 0.8541666666666666,
+  "operations": 37970.57638888889
+ },
+ {
+  "network": "snn_k1",
+  "fold": 2,
+  "rate": 0.001,
+  "penalty": 0.1,
+  "activity": 0.263702392578125,
+  "accuracy": 0.8888888888888888,
+  "operations": 34296.3125
+ },
+ {
+  "network": "snn_k1",
+  "fold": 2,
+  "rate": 0.001,
+  "penalty": 1.0,
+  "activity": 0.1276685893535614,
+  "accuracy": 0.8333333333333334,
+  "operations": 18897.993055555555
+ },
+ {
+  "network": "snn_k1",
+  "fold": 2,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 0.236480712890625,
+  "accuracy": 0.8854166666666666,
+  "operations": 30418.45138888889
+ },
+ {
+  "network": "snn_k1",
+  "fold": 2,
+  "rate": 0.005,
+  "penalty": 0.1,
+  "activity": 0.2036810964345932,
+  "accuracy": 0.8923611111111112,
+  "operations": 27200.36111111111
+ },
+ {
+  "network": "snn_k1",
+  "fold": 2,
+  "rate": 0.005,
+  "penalty": 1.0,
+  "activity": 0.0849846750497818,
+  "accuracy": 0.8993055555555556,
+  "operations": 14502.243055555555
+ },
+ {
+  "network": "snn_k1",
+  "fold": 3,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 0.290679931640625,
+  "accuracy": 0.8611111111111112,
+  "operations": 37245.006944444445
+ },
+ {
+  "network": "snn_k1",
+  "fold": 3,
+  "rate": 0.001,
+  "penalty": 0.1,
+  "activity": 0.2601962685585022,
+  "accuracy": 0.8680555555555556,
+  "operations": 33698.631944444445
+ },
+ {
+  "network": "snn_k1",
+  "fold": 3,
+  "rate": 0.001,
+  "penalty": 1.0,
+  "activity": 0.1292656809091568,
+  "accuracy": 0.84375,
+  "operations": 19033.01388888889
+ },
+ {
+  "network": "snn_k1",
+  "fold": 3,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 0.2479180246591568,
+  "accuracy": 0.8923611111111112,
+  "operations": 31792.458333333332
+ },
+ {
+  "network": "snn_k1",
+  "fold": 3,
+  "rate": 0.005,
+  "penalty": 0.1,
+  "activity": 0.2004970908164978,
+  "accuracy": 0.8923611111111112,
+  "operations": 26891.3125
+ },
+ {
+  "network": "snn_k1",
+  "fold": 3,
+  "rate": 0.005,
+  "penalty": 1.0,
+  "activity": 0.0893622487783432,
+  "accuracy": 0.8888888888888888,
+  "operations": 14899.069444444445
+ },
+ {
+  "network": "snn_k1",
+  "fold": 4,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 0.286956787109375,
+  "accuracy": 0.8923611111111112,
+  "operations": 36827.32638888889
+ },
+ {
+  "network": "snn_k1",
+  "fold": 4,
+  "rate": 0.001,
+  "penalty": 0.1,
+  "activity": 0.2652519941329956,
+  "accuracy": 0.8854166666666666,
+  "operations": 34304.180555555555
+ },
+ {
+  "network": "snn_k1",
+  "fold": 4,
+  "rate": 0.001,
+  "penalty": 1.0,
+  "activity": 0.1294013112783432,
+  "accuracy": 0.8368055555555556,
+  "operations": 18922.847222222223
+ },
+ {
+  "network": "snn_k1",
+  "fold": 4,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 0.2360093891620636,
+  "accuracy": 0.8993055555555556,
+  "operations": 30656.73611111111
+ },
+ {
+  "network": "snn_k1",
+  "fold": 4,
+  "rate": 0.005,
+  "penalty": 0.1,
+  "activity": 0.1998426616191864,
+  "accuracy": 0.9236111111111112,
+  "operations": 27069.055555555555
+ },
+ {
+  "network": "snn_k1",
+  "fold": 4,
+  "rate": 0.005,
+  "penalty": 1.0,
+  "activity": 0.0875040665268898,
+  "accuracy": 0.9027777777777778,
+  "operations": 14894.708333333334
+ },
+ {
+  "network": "gru",
+  "fold": 0,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 0.0,
+  "accuracy": 0.9548611111111112,
+  "operations": 119803.64583333333
+ },
+ {
+  "network": "gru",
+  "fold": 0,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 0.0,
+  "accuracy": 0.9756944444444444,
+  "operations": 119803.64583333333
+ },
+ {
+  "network": "gru",
+  "fold": 1,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 0.0,
+  "accuracy": 0.9548611111111112,
+  "operations": 119805.16666666667
+ },
+ {
+  "network": "gru",
+  "fold": 1,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 0.0,
+  "accuracy": 0.9826388888888888,
+  "operations": 119805.16666666667
+ },
+ {
+  "network": "gru",
+  "fold": 2,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 0.0,
+  "accuracy": 0.96875,
+  "operations": 119821.89583333333
+ },
+ {
+  "network": "gru",
+  "fold": 2,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 0.0,
+  "accuracy": 0.96875,
+  "operations": 119821.89583333333
+ },
+ {
+  "network": "gru",
+  "fold": 3,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 0.0,
+  "accuracy": 0.9479166666666666,
+  "operations": 119767.14583333333
+ },
+ {
+  "network": "gru",
+  "fold": 3,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 0.0,
+  "accuracy": 0.9722222222222222,
+  "operations": 119767.14583333333
+ },
+ {
+  "network": "gru",
+  "fold": 4,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 0.0,
+  "accuracy": 0.9652777777777778,
+  "operations": 119844.70833333333
+ },
+ {
+  "network": "gru",
+  "fold": 4,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 0.0,
+  "accuracy": 0.9756944444444444,
+  "operations": 119844.70833333333
+ },
+ {
+  "network": "mlp",
+  "fold": 0,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 1.1697778701782227,
+  "accuracy": 0.96875,
+  "operations": 13217.25
+ },
+ {
+  "network": "mlp",
+  "fold": 0,
+  "rate": 0.001,
+  "penalty": 0.1,
+  "activity": 0.3935491740703583,
+  "accuracy": 0.9722222222222222,
+  "operations": 10108.652777777777
+ },
+ {
+  "network": "mlp",
+  "fold": 0,
+  "rate": 0.001,
+  "penalty": 1.0,
+  "activity": 0.09108768403530121,
+  "accuracy": 0.9756944444444444,
+  "operations": 5710.791666666667
+ },
+ {
+  "network": "mlp",
+  "fold": 0,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 1.212908148765564,
+  "accuracy": 0.9722222222222222,
+  "operations": 11389.951388888889
+ },
+ {
+  "network": "mlp",
+  "fold": 0,
+  "rate": 0.005,
+  "penalty": 0.1,
+  "activity": 0.15576566755771637,
+  "accuracy": 0.9722222222222222,
+  "operations": 6320.090277777777
+ },
+ {
+  "network": "mlp",
+  "fold": 0,
+  "rate": 0.005,
+  "penalty": 1.0,
+  "activity": 0.024658259004354477,
+  "accuracy": 0.9756944444444444,
+  "operations": 4018.0833333333335
+ },
+ {
+  "network": "mlp",
+  "fold": 1,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 1.1385670900344849,
+  "accuracy": 0.9722222222222222,
+  "operations": 13006.159722222223
+ },
+ {
+  "network": "mlp",
+  "fold": 1,
+  "rate": 0.001,
+  "penalty": 0.1,
+  "activity": 0.39075660705566406,
+  "accuracy": 0.9618055555555556,
+  "operations": 10135.118055555555
+ },
+ {
+  "network": "mlp",
+  "fold": 1,
+  "rate": 0.001,
+  "penalty": 1.0,
+  "activity": 0.08603332936763763,
+  "accuracy": 0.9791666666666666,
+  "operations": 5581.680555555556
+ },
+ {
+  "network": "mlp",
+  "fold": 1,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 1.163360357284546,
+  "accuracy": 0.9722222222222222,
+  "operations": 11426.638888888889
+ },
+ {
+  "network": "mlp",
+  "fold": 1,
+  "rate": 0.005,
+  "penalty": 0.1,
+  "activity": 0.15621040761470795,
+  "accuracy": 0.96875,
+  "operations": 6343.215277777777
+ },
+ {
+  "network": "mlp",
+  "fold": 1,
+  "rate": 0.005,
+  "penalty": 1.0,
+  "activity": 0.027469875290989876,
+  "accuracy": 0.9652777777777778,
+  "operations": 4041.465277777778
+ },
+ {
+  "network": "mlp",
+  "fold": 2,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 1.2058240175247192,
+  "accuracy": 0.9756944444444444,
+  "operations": 13045.965277777777
+ },
+ {
+  "network": "mlp",
+  "fold": 2,
+  "rate": 0.001,
+  "penalty": 0.1,
+  "activity": 0.39358967542648315,
+  "accuracy": 0.9826388888888888,
+  "operations": 10155.097222222223
+ },
+ {
+  "network": "mlp",
+  "fold": 2,
+  "rate": 0.001,
+  "penalty": 1.0,
+  "activity": 0.09058022499084473,
+  "accuracy": 0.9826388888888888,
+  "operations": 5615.270833333333
+ },
+ {
+  "network": "mlp",
+  "fold": 2,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 1.2429254055023193,
+  "accuracy": 0.96875,
+  "operations": 11592.159722222223
+ },
+ {
+  "network": "mlp",
+  "fold": 2,
+  "rate": 0.005,
+  "penalty": 0.1,
+  "activity": 0.16404151916503906,
+  "accuracy": 0.9826388888888888,
+  "operations": 6373.958333333333
+ },
+ {
+  "network": "mlp",
+  "fold": 2,
+  "rate": 0.005,
+  "penalty": 1.0,
+  "activity": 0.027797464281320572,
+  "accuracy": 0.9791666666666666,
+  "operations": 4043.9305555555557
+ },
+ {
+  "network": "mlp",
+  "fold": 3,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 1.2078514099121094,
+  "accuracy": 0.9548611111111112,
+  "operations": 13108.902777777777
+ },
+ {
+  "network": "mlp",
+  "fold": 3,
+  "rate": 0.001,
+  "penalty": 0.1,
+  "activity": 0.40135496854782104,
+  "accuracy": 0.9583333333333334,
+  "operations": 10223.930555555555
+ },
+ {
+  "network": "mlp",
+  "fold": 3,
+  "rate": 0.001,
+  "penalty": 1.0,
+  "activity": 0.0946640819311142,
+  "accuracy": 0.9722222222222222,
+  "operations": 5677.493055555556
+ },
+ {
+  "network": "mlp",
+  "fold": 3,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 1.1792758703231812,
+  "accuracy": 0.9583333333333334,
+  "operations": 11370.048611111111
+ },
+ {
+  "network": "mlp",
+  "fold": 3,
+  "rate": 0.005,
+  "penalty": 0.1,
+  "activity": 0.1604628562927246,
+  "accuracy": 0.9756944444444444,
+  "operations": 6401.152777777777
+ },
+ {
+  "network": "mlp",
+  "fold": 3,
+  "rate": 0.005,
+  "penalty": 1.0,
+  "activity": 0.030580826103687286,
+  "accuracy": 0.9826388888888888,
+  "operations": 4085.5208333333335
+ },
+ {
+  "network": "mlp",
+  "fold": 4,
+  "rate": 0.001,
+  "penalty": 0.0,
+  "activity": 1.1514692306518555,
+  "accuracy": 0.9618055555555556,
+  "operations": 13071.722222222223
+ },
+ {
+  "network": "mlp",
+  "fold": 4,
+  "rate": 0.001,
+  "penalty": 0.1,
+  "activity": 0.38109052181243896,
+  "accuracy": 0.96875,
+  "operations": 10132.569444444445
+ },
+ {
+  "network": "mlp",
+  "fold": 4,
+  "rate": 0.001,
+  "penalty": 1.0,
+  "activity": 0.0911540612578392,
+  "accuracy": 0.9791666666666666,
+  "operations": 5696.368055555556
+ },
+ {
+  "network": "mlp",
+  "fold": 4,
+  "rate": 0.005,
+  "penalty": 0.0,
+  "activity": 1.1944702863693237,
+  "accuracy": 0.9618055555555556,
+  "operations": 11708.909722222223
+ },
+ {
+  "network": "mlp",
+  "fold": 4,
+  "rate": 0.005,
+  "penalty": 0.1,
+  "activity": 0.15213653445243835,
+  "accuracy": 0.9791666666666666,
+  "operations": 6310.805555555556
+ },
+ {
+  "network": "mlp",
+  "fold": 4,
+  "rate": 0.005,
+  "penalty": 1.0,
+  "activity": 0.02757522463798523,
+  "accuracy": 0.9756944444444444,
+  "operations": 3993.5763888888887
+ }
+]
