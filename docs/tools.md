@@ -23,6 +23,7 @@ The check compares an snnTorch neuron with the same equations in plain Python, e
 - **PyTorch** is the CPU build, linked directly: the package index redirects to a host the session cannot reach.
 - **NIR export** needs `beta` and `threshold` as one value per neuron, and a sample input without a batch dimension. The script shows how.
 - **Which operators ran:** use `torch.profiler` with `ProfilerActivity.CPU`. A claim that matrix multiplication was removed needs this evidence, as the [track's protocol](neuromorphic-matmul-free.md) requires.
+- **Compiled kernels:** Numba works here. Its `inspect_asm` shows the generated instructions; check them before timing. In MMF-001, indexing a one-column matrix instead of a plain vector made a kernel about five times slower.
 - **Data without downloads:** scikit-learn's `load_digits` (1,797 images of 8×8 pixels), and synthetic data from a recorded seed.
 
 CI does not install this stack. Run an experiment's tests locally, and have test files that need it start with `pytest.importorskip("torch")` so CI still passes. State in the pull request that they ran locally.

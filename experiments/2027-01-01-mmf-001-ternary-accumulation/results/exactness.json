@@ -1,0 +1,52 @@
+{
+ "groups": {
+  "fixed": {
+   "cases": 1,
+   "elements_per_implementation": 6,
+   "mismatches_dense_float": 0,
+   "mismatches_torch_events": 0,
+   "mismatches_compiled": 0,
+   "mismatches_compiled_mul": 0,
+   "mismatches_scalar": 0,
+   "elements_scalar": 6
+  },
+  "exhaustive": {
+   "cases": 1,
+   "elements_per_implementation": 50625,
+   "mismatches_dense_float": 0,
+   "mismatches_torch_events": 0,
+   "mismatches_compiled": 0,
+   "mismatches_compiled_mul": 0,
+   "mismatches_scalar": 0,
+   "elements_scalar": 50625
+  },
+  "extreme": {
+   "cases": 1,
+   "elements_per_implementation": 6,
+   "mismatches_dense_float": 0,
+   "mismatches_torch_events": 0,
+   "mismatches_compiled": 0,
+   "mismatches_compiled_mul": 0,
+   "mismatches_scalar": 0,
+   "elements_scalar": 6
+  },
+  "random": {
+   "cases": 210,
+   "elements_per_implementation": 1667520,
+   "mismatches_dense_float": 0,
+   "mismatches_torch_events": 0,
+   "mismatches_compiled": 0,
+   "mismatches_compiled_mul": 0,
+   "mismatches_scalar": 0,
+   "elements_scalar": 52110
+  }
+ },
+ "count_errors": 0,
+ "counted": {
+  "products": 840,
+  "dense_macs": 35721432,
+  "additions": 6805969,
+  "subtractions": 6809262,
+  "skipped": 22106201
+ }
+}

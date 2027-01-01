@@ -1,0 +1,39 @@
+{
+ "dense_float": {
+  "operators": {
+   "aten::mm": 1,
+   "aten::resolve_conj": 3
+  },
+  "multiplications": {
+   "aten::mm": 1
+  }
+ },
+ "torch_events": {
+  "operators": {
+   "aten::zeros": 2,
+   "aten::empty": 4,
+   "aten::zero_": 2,
+   "aten::fill_": 2,
+   "aten::index_select": 2,
+   "aten::select": 8,
+   "aten::as_strided": 8,
+   "aten::index_add_": 2,
+   "aten::sub_": 1
+  },
+  "multiplications": {}
+ },
+ "compiled": {
+  "vector_multiplications": {},
+  "scalar_integer_multiplications": 22,
+  "vector_additions": 168,
+  "vector_subtractions": 20
+ },
+ "compiled_mul": {
+  "vector_multiplications": {
+   "vpmulld": 30
+  },
+  "scalar_integer_multiplications": 48,
+  "vector_additions": 126,
+  "vector_subtractions": 0
+ }
+}

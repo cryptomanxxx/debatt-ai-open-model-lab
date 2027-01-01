@@ -1,0 +1,3282 @@
+[
+ {
+  "size": 256,
+  "batch": 1,
+  "zero_fraction": 0.3333333333333333,
+  "seed": 0,
+  "nonzero": 43551,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 348408,
+   "compiled": 176256,
+   "compiled_mul": 349436
+  },
+  "microseconds": {
+   "dense_float": [
+    8.6,
+    8.661,
+    8.746
+   ],
+   "torch_events": [
+    2801.774,
+    2840.926,
+    3027.321
+   ],
+   "compiled": [
+    102.507,
+    103.573,
+    104.408
+   ],
+   "compiled_mul": [
+    143.049,
+    144.045,
+    144.893
+   ]
+  },
+  "loops": {
+   "dense_float": 245,
+   "torch_events": 1,
+   "compiled": 21,
+   "compiled_mul": 15
+  }
+ },
+ {
+  "size": 256,
+  "batch": 1,
+  "zero_fraction": 0.3333333333333333,
+  "seed": 1,
+  "nonzero": 43557,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 348456,
+   "compiled": 176280,
+   "compiled_mul": 349484
+  },
+  "microseconds": {
+   "dense_float": [
+    8.548,
+    8.608,
+    8.649
+   ],
+   "torch_events": [
+    2905.878,
+    2923.931,
+    2991.738
+   ],
+   "compiled": [
+    102.355,
+    103.379,
+    104.025
+   ],
+   "compiled_mul": [
+    143.117,
+    144.295,
+    144.886
+   ]
+  },
+  "loops": {
+   "dense_float": 240,
+   "torch_events": 1,
+   "compiled": 22,
+   "compiled_mul": 15
+  }
+ },
+ {
+  "size": 256,
+  "batch": 1,
+  "zero_fraction": 0.3333333333333333,
+  "seed": 2,
+  "nonzero": 43660,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 349280,
+   "compiled": 176692,
+   "compiled_mul": 350308
+  },
+  "microseconds": {
+   "dense_float": [
+    8.916,
+    9.003,
+    9.071
+   ],
+   "torch_events": [
+    2840.345,
+    2862.337,
+    2896.239
+   ],
+   "compiled": [
+    103.258,
+    104.131,
+    104.878
+   ],
+   "compiled_mul": [
+    145.75,
+    147.097,
+    147.493
+   ]
+  },
+  "loops": {
+   "dense_float": 242,
+   "torch_events": 1,
+   "compiled": 21,
+   "compiled_mul": 15
+  }
+ },
+ {
+  "size": 256,
+  "batch": 1,
+  "zero_fraction": 0.3333333333333333,
+  "seed": 3,
+  "nonzero": 43472,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 347776,
+   "compiled": 175940,
+   "compiled_mul": 348804
+  },
+  "microseconds": {
+   "dense_float": [
+    8.599,
+    8.655,
+    8.701
+   ],
+   "torch_events": [
+    2819.174,
+    2837.292,
+    2910.962
+   ],
+   "compiled": [
+    102.624,
+    103.121,
+    103.887
+   ],
+   "compiled_mul": [
+    143.445,
+    144.213,
+    145.167
+   ]
+  },
+  "loops": {
+   "dense_float": 247,
+   "torch_events": 1,
+   "compiled": 21,
+   "compiled_mul": 15
+  }
+ },
+ {
+  "size": 256,
+  "batch": 1,
+  "zero_fraction": 0.3333333333333333,
+  "seed": 4,
+  "nonzero": 43620,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 348960,
+   "compiled": 176532,
+   "compiled_mul": 349988
+  },
+  "microseconds": {
+   "dense_float": [
+    8.49,
+    8.566,
+    8.61
+   ],
+   "torch_events": [
+    2768.358,
+    2788.218,
+    2865.658
+   ],
+   "compiled": [
+    103.512,
+    103.83,
+    104.763
+   ],
+   "compiled_mul": [
+    142.986,
+    144.582,
+    145.491
+   ]
+  },
+  "loops": {
+   "dense_float": 247,
+   "torch_events": 1,
+   "compiled": 21,
+   "compiled_mul": 15
+  }
+ },
+ {
+  "size": 256,
+  "batch": 1,
+  "zero_fraction": 0.5,
+  "seed": 0,
+  "nonzero": 32622,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 260976,
+   "compiled": 132540,
+   "compiled_mul": 262004
+  },
+  "microseconds": {
+   "dense_float": [
+    8.587,
+    8.65,
+    8.779
+   ],
+   "torch_events": [
+    2050.416,
+    2064.412,
+    2148.867
+   ],
+   "compiled": [
+    76.931,
+    77.475,
+    77.85
+   ],
+   "compiled_mul": [
+    107.428,
+    108.388,
+    108.912
+   ]
+  },
+  "loops": {
+   "dense_float": 244,
+   "torch_events": 2,
+   "compiled": 28,
+   "compiled_mul": 20
+  }
+ },
+ {
+  "size": 256,
+  "batch": 1,
+  "zero_fraction": 0.5,
+  "seed": 1,
+  "nonzero": 32649,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 261192,
+   "compiled": 132648,
+   "compiled_mul": 262220
+  },
+  "microseconds": {
+   "dense_float": [
+    8.545,
+    8.612,
+    8.756
+   ],
+   "torch_events": [
+    2074.284,
+    2130.8,
+    2182.102
+   ],
+   "compiled": [
+    77.964,
+    78.515,
+    79.093
+   ],
+   "compiled_mul": [
+    107.501,
+    108.735,
+    109.355
+   ]
+  },
+  "loops": {
+   "dense_float": 205,
+   "torch_events": 2,
+   "compiled": 28,
+   "compiled_mul": 20
+  }
+ },
+ {
+  "size": 256,
+  "batch": 1,
+  "zero_fraction": 0.5,
+  "seed": 2,
+  "nonzero": 32516,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 260128,
+   "compiled": 132116,
+   "compiled_mul": 261156
+  },
+  "microseconds": {
+   "dense_float": [
+    8.529,
+    8.607,
+    8.677
+   ],
+   "torch_events": [
+    2050.18,
+    2075.723,
+    2115.718
+   ],
+   "compiled": [
+    78.821,
+    79.625,
+    80.011
+   ],
+   "compiled_mul": [
+    107.129,
+    108.049,
+    108.562
+   ]
+  },
+  "loops": {
+   "dense_float": 247,
+   "torch_events": 2,
+   "compiled": 27,
+   "compiled_mul": 20
+  }
+ },
+ {
+  "size": 256,
+  "batch": 1,
+  "zero_fraction": 0.5,
+  "seed": 3,
+  "nonzero": 32755,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 262040,
+   "compiled": 133072,
+   "compiled_mul": 263068
+  },
+  "microseconds": {
+   "dense_float": [
+    8.457,
+    8.54,
+    8.568
+   ],
+   "torch_events": [
+    2048.259,
+    2055.982,
+    2086.006
+   ],
+   "compiled": [
+    77.177,
+    77.97,
+    78.231
+   ],
+   "compiled_mul": [
+    107.723,
+    108.304,
+    109.271
+   ]
+  },
+  "loops": {
+   "dense_float": 244,
+   "torch_events": 2,
+   "compiled": 28,
+   "compiled_mul": 20
+  }
+ },
+ {
+  "size": 256,
+  "batch": 1,
+  "zero_fraction": 0.5,
+  "seed": 4,
+  "nonzero": 32801,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 262408,
+   "compiled": 133256,
+   "compiled_mul": 263436
+  },
+  "microseconds": {
+   "dense_float": [
+    8.525,
+    8.602,
+    8.716
+   ],
+   "torch_events": [
+    2053.657,
+    2073.137,
+    2138.929
+   ],
+   "compiled": [
+    78.379,
+    79.38,
+    79.967
+   ],
+   "compiled_mul": [
+    107.854,
+    108.603,
+    109.166
+   ]
+  },
+  "loops": {
+   "dense_float": 247,
+   "torch_events": 2,
+   "compiled": 27,
+   "compiled_mul": 20
+  }
+ },
+ {
+  "size": 256,
+  "batch": 1,
+  "zero_fraction": 0.9,
+  "seed": 0,
+  "nonzero": 6396,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 51168,
+   "compiled": 27636,
+   "compiled_mul": 52196
+  },
+  "microseconds": {
+   "dense_float": [
+    8.505,
+    8.593,
+    8.757
+   ],
+   "torch_events": [
+    429.701,
+    440.685,
+    475.4
+   ],
+   "compiled": [
+    17.65,
+    17.812,
+    17.994
+   ],
+   "compiled_mul": [
+    22.205,
+    22.38,
+    22.584
+   ]
+  },
+  "loops": {
+   "dense_float": 206,
+   "torch_events": 5,
+   "compiled": 120,
+   "compiled_mul": 93
+  }
+ },
+ {
+  "size": 256,
+  "batch": 1,
+  "zero_fraction": 0.9,
+  "seed": 1,
+  "nonzero": 6637,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 53096,
+   "compiled": 28600,
+   "compiled_mul": 54124
+  },
+  "microseconds": {
+   "dense_float": [
+    8.454,
+    8.496,
+    8.584
+   ],
+   "torch_events": [
+    450.031,
+    454.097,
+    483.464
+   ],
+   "compiled": [
+    18.225,
+    18.392,
+    18.674
+   ],
+   "compiled_mul": [
+    22.964,
+    23.205,
+    23.41
+   ]
+  },
+  "loops": {
+   "dense_float": 206,
+   "torch_events": 5,
+   "compiled": 116,
+   "compiled_mul": 90
+  }
+ },
+ {
+  "size": 256,
+  "batch": 1,
+  "zero_fraction": 0.9,
+  "seed": 2,
+  "nonzero": 6522,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 52176,
+   "compiled": 28140,
+   "compiled_mul": 53204
+  },
+  "microseconds": {
+   "dense_float": [
+    8.468,
+    8.55,
+    8.602
+   ],
+   "torch_events": [
+    446.25,
+    450.858,
+    464.223
+   ],
+   "compiled": [
+    18.286,
+    18.439,
+    18.648
+   ],
+   "compiled_mul": [
+    22.496,
+    22.66,
+    22.929
+   ]
+  },
+  "loops": {
+   "dense_float": 248,
+   "torch_events": 5,
+   "compiled": 116,
+   "compiled_mul": 92
+  }
+ },
+ {
+  "size": 256,
+  "batch": 1,
+  "zero_fraction": 0.9,
+  "seed": 3,
+  "nonzero": 6495,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 51960,
+   "compiled": 28032,
+   "compiled_mul": 52988
+  },
+  "microseconds": {
+   "dense_float": [
+    8.523,
+    8.591,
+    8.664
+   ],
+   "torch_events": [
+    432.331,
+    444.035,
+    474.044
+   ],
+   "compiled": [
+    17.951,
+    18.177,
+    18.282
+   ],
+   "compiled_mul": [
+    22.595,
+    22.792,
+    23.016
+   ]
+  },
+  "loops": {
+   "dense_float": 220,
+   "torch_events": 5,
+   "compiled": 118,
+   "compiled_mul": 91
+  }
+ },
+ {
+  "size": 256,
+  "batch": 1,
+  "zero_fraction": 0.9,
+  "seed": 4,
+  "nonzero": 6651,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 53208,
+   "compiled": 28656,
+   "compiled_mul": 54236
+  },
+  "microseconds": {
+   "dense_float": [
+    8.509,
+    8.584,
+    8.704
+   ],
+   "torch_events": [
+    442.842,
+    450.472,
+    474.547
+   ],
+   "compiled": [
+    18.621,
+    18.709,
+    18.866
+   ],
+   "compiled_mul": [
+    23.153,
+    23.28,
+    23.435
+   ]
+  },
+  "loops": {
+   "dense_float": 219,
+   "torch_events": 5,
+   "compiled": 114,
+   "compiled_mul": 89
+  }
+ },
+ {
+  "size": 256,
+  "batch": 1,
+  "zero_fraction": 0.99,
+  "seed": 0,
+  "nonzero": 653,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 5224,
+   "compiled": 4664,
+   "compiled_mul": 6252
+  },
+  "microseconds": {
+   "dense_float": [
+    8.448,
+    8.543,
+    8.601
+   ],
+   "torch_events": [
+    61.68,
+    62.81,
+    65.998
+   ],
+   "compiled": [
+    2.252,
+    2.268,
+    2.287
+   ],
+   "compiled_mul": [
+    2.425,
+    2.449,
+    2.469
+   ]
+  },
+  "loops": {
+   "dense_float": 248,
+   "torch_events": 36,
+   "compiled": 943,
+   "compiled_mul": 861
+  }
+ },
+ {
+  "size": 256,
+  "batch": 1,
+  "zero_fraction": 0.99,
+  "seed": 1,
+  "nonzero": 632,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 5056,
+   "compiled": 4580,
+   "compiled_mul": 6084
+  },
+  "microseconds": {
+   "dense_float": [
+    8.408,
+    8.449,
+    8.537
+   ],
+   "torch_events": [
+    61.681,
+    63.767,
+    66.508
+   ],
+   "compiled": [
+    2.225,
+    2.244,
+    2.266
+   ],
+   "compiled_mul": [
+    2.397,
+    2.429,
+    2.443
+   ]
+  },
+  "loops": {
+   "dense_float": 248,
+   "torch_events": 36,
+   "compiled": 943,
+   "compiled_mul": 877
+  }
+ },
+ {
+  "size": 256,
+  "batch": 1,
+  "zero_fraction": 0.99,
+  "seed": 2,
+  "nonzero": 700,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 5600,
+   "compiled": 4852,
+   "compiled_mul": 6628
+  },
+  "microseconds": {
+   "dense_float": [
+    8.392,
+    8.48,
+    8.542
+   ],
+   "torch_events": [
+    65.427,
+    66.27,
+    70.012
+   ],
+   "compiled": [
+    2.296,
+    2.319,
+    2.344
+   ],
+   "compiled_mul": [
+    2.481,
+    2.496,
+    2.512
+   ]
+  },
+  "loops": {
+   "dense_float": 246,
+   "torch_events": 34,
+   "compiled": 923,
+   "compiled_mul": 866
+  }
+ },
+ {
+  "size": 256,
+  "batch": 1,
+  "zero_fraction": 0.99,
+  "seed": 3,
+  "nonzero": 678,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 5424,
+   "compiled": 4764,
+   "compiled_mul": 6452
+  },
+  "microseconds": {
+   "dense_float": [
+    8.449,
+    8.504,
+    8.565
+   ],
+   "torch_events": [
+    63.964,
+    66.617,
+    69.862
+   ],
+   "compiled": [
+    2.272,
+    2.293,
+    2.322
+   ],
+   "compiled_mul": [
+    2.487,
+    2.503,
+    2.544
+   ]
+  },
+  "loops": {
+   "dense_float": 246,
+   "torch_events": 35,
+   "compiled": 927,
+   "compiled_mul": 849
+  }
+ },
+ {
+  "size": 256,
+  "batch": 1,
+  "zero_fraction": 0.99,
+  "seed": 4,
+  "nonzero": 629,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 5032,
+   "compiled": 4568,
+   "compiled_mul": 6060
+  },
+  "microseconds": {
+   "dense_float": [
+    8.449,
+    8.507,
+    8.592
+   ],
+   "torch_events": [
+    60.845,
+    62.349,
+    64.411
+   ],
+   "compiled": [
+    2.234,
+    2.25,
+    2.263
+   ],
+   "compiled_mul": [
+    2.366,
+    2.379,
+    2.397
+   ]
+  },
+  "loops": {
+   "dense_float": 247,
+   "torch_events": 34,
+   "compiled": 824,
+   "compiled_mul": 806
+  }
+ },
+ {
+  "size": 256,
+  "batch": 64,
+  "zero_fraction": 0.3333333333333333,
+  "seed": 0,
+  "nonzero": 43657,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 349256,
+   "compiled": 176680,
+   "compiled_mul": 350284
+  },
+  "microseconds": {
+   "dense_float": [
+    91.307,
+    92.08,
+    93.855
+   ],
+   "torch_events": [
+    4118.066,
+    4275.395,
+    4432.261
+   ],
+   "compiled": [
+    395.223,
+    397.767,
+    401.775
+   ],
+   "compiled_mul": [
+    375.167,
+    376.368,
+    379.208
+   ]
+  },
+  "loops": {
+   "dense_float": 25,
+   "torch_events": 1,
+   "compiled": 6,
+   "compiled_mul": 6
+  }
+ },
+ {
+  "size": 256,
+  "batch": 64,
+  "zero_fraction": 0.3333333333333333,
+  "seed": 1,
+  "nonzero": 43680,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 349440,
+   "compiled": 176772,
+   "compiled_mul": 350468
+  },
+  "microseconds": {
+   "dense_float": [
+    76.407,
+    77.028,
+    77.955
+   ],
+   "torch_events": [
+    4296.621,
+    4414.387,
+    4531.891
+   ],
+   "compiled": [
+    384.729,
+    387.026,
+    390.451
+   ],
+   "compiled_mul": [
+    372.333,
+    374.818,
+    379.333
+   ]
+  },
+  "loops": {
+   "dense_float": 30,
+   "torch_events": 1,
+   "compiled": 6,
+   "compiled_mul": 6
+  }
+ },
+ {
+  "size": 256,
+  "batch": 64,
+  "zero_fraction": 0.3333333333333333,
+  "seed": 2,
+  "nonzero": 43633,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 349064,
+   "compiled": 176584,
+   "compiled_mul": 350092
+  },
+  "microseconds": {
+   "dense_float": [
+    91.369,
+    92.171,
+    93.418
+   ],
+   "torch_events": [
+    4440.157,
+    4503.687,
+    4644.804
+   ],
+   "compiled": [
+    331.548,
+    334.55,
+    339.156
+   ],
+   "compiled_mul": [
+    376.146,
+    379.698,
+    383.021
+   ]
+  },
+  "loops": {
+   "dense_float": 25,
+   "torch_events": 1,
+   "compiled": 7,
+   "compiled_mul": 6
+  }
+ },
+ {
+  "size": 256,
+  "batch": 64,
+  "zero_fraction": 0.3333333333333333,
+  "seed": 3,
+  "nonzero": 43633,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 349064,
+   "compiled": 176584,
+   "compiled_mul": 350092
+  },
+  "microseconds": {
+   "dense_float": [
+    92.439,
+    93.801,
+    95.222
+   ],
+   "torch_events": [
+    4411.849,
+    4546.393,
+    4698.771
+   ],
+   "compiled": [
+    354.035,
+    356.39,
+    359.413
+   ],
+   "compiled_mul": [
+    424.013,
+    428.012,
+    431.76
+   ]
+  },
+  "loops": {
+   "dense_float": 25,
+   "torch_events": 1,
+   "compiled": 6,
+   "compiled_mul": 5
+  }
+ },
+ {
+  "size": 256,
+  "batch": 64,
+  "zero_fraction": 0.3333333333333333,
+  "seed": 4,
+  "nonzero": 43755,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 350040,
+   "compiled": 177072,
+   "compiled_mul": 351068
+  },
+  "microseconds": {
+   "dense_float": [
+    91.758,
+    92.259,
+    93.904
+   ],
+   "torch_events": [
+    4181.547,
+    4302.992,
+    4454.375
+   ],
+   "compiled": [
+    387.0,
+    388.53,
+    392.07
+   ],
+   "compiled_mul": [
+    415.811,
+    418.575,
+    423.929
+   ]
+  },
+  "loops": {
+   "dense_float": 25,
+   "torch_events": 1,
+   "compiled": 6,
+   "compiled_mul": 5
+  }
+ },
+ {
+  "size": 256,
+  "batch": 64,
+  "zero_fraction": 0.5,
+  "seed": 0,
+  "nonzero": 32736,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 261888,
+   "compiled": 132996,
+   "compiled_mul": 262916
+  },
+  "microseconds": {
+   "dense_float": [
+    91.573,
+    92.565,
+    94.512
+   ],
+   "torch_events": [
+    3212.701,
+    3325.008,
+    3574.464
+   ],
+   "compiled": [
+    207.428,
+    209.794,
+    210.673
+   ],
+   "compiled_mul": [
+    277.838,
+    278.614,
+    281.677
+   ]
+  },
+  "loops": {
+   "dense_float": 25,
+   "torch_events": 1,
+   "compiled": 11,
+   "compiled_mul": 8
+  }
+ },
+ {
+  "size": 256,
+  "batch": 64,
+  "zero_fraction": 0.5,
+  "seed": 1,
+  "nonzero": 33034,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 264272,
+   "compiled": 134188,
+   "compiled_mul": 265300
+  },
+  "microseconds": {
+   "dense_float": [
+    90.579,
+    91.43,
+    91.962
+   ],
+   "torch_events": [
+    3113.792,
+    3194.479,
+    3350.986
+   ],
+   "compiled": [
+    253.357,
+    255.247,
+    256.56
+   ],
+   "compiled_mul": [
+    311.793,
+    312.275,
+    313.684
+   ]
+  },
+  "loops": {
+   "dense_float": 25,
+   "torch_events": 1,
+   "compiled": 9,
+   "compiled_mul": 7
+  }
+ },
+ {
+  "size": 256,
+  "batch": 64,
+  "zero_fraction": 0.5,
+  "seed": 2,
+  "nonzero": 32710,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 261680,
+   "compiled": 132892,
+   "compiled_mul": 262708
+  },
+  "microseconds": {
+   "dense_float": [
+    90.748,
+    91.393,
+    93.237
+   ],
+   "torch_events": [
+    3092.97,
+    3120.16,
+    3199.63
+   ],
+   "compiled": [
+    251.644,
+    254.167,
+    256.831
+   ],
+   "compiled_mul": [
+    275.729,
+    277.895,
+    279.475
+   ]
+  },
+  "loops": {
+   "dense_float": 25,
+   "torch_events": 1,
+   "compiled": 9,
+   "compiled_mul": 8
+  }
+ },
+ {
+  "size": 256,
+  "batch": 64,
+  "zero_fraction": 0.5,
+  "seed": 3,
+  "nonzero": 32808,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 262464,
+   "compiled": 133284,
+   "compiled_mul": 263492
+  },
+  "microseconds": {
+   "dense_float": [
+    90.87,
+    92.118,
+    93.185
+   ],
+   "torch_events": [
+    3176.351,
+    3270.035,
+    3397.546
+   ],
+   "compiled": [
+    205.728,
+    207.535,
+    209.597
+   ],
+   "compiled_mul": [
+    277.429,
+    279.547,
+    281.091
+   ]
+  },
+  "loops": {
+   "dense_float": 25,
+   "torch_events": 1,
+   "compiled": 11,
+   "compiled_mul": 8
+  }
+ },
+ {
+  "size": 256,
+  "batch": 64,
+  "zero_fraction": 0.5,
+  "seed": 4,
+  "nonzero": 32602,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 260816,
+   "compiled": 132460,
+   "compiled_mul": 261844
+  },
+  "microseconds": {
+   "dense_float": [
+    90.95,
+    91.558,
+    92.685
+   ],
+   "torch_events": [
+    3134.877,
+    3221.642,
+    3345.815
+   ],
+   "compiled": [
+    245.694,
+    246.551,
+    248.033
+   ],
+   "compiled_mul": [
+    275.27,
+    277.429,
+    278.75
+   ]
+  },
+  "loops": {
+   "dense_float": 25,
+   "torch_events": 1,
+   "compiled": 9,
+   "compiled_mul": 8
+  }
+ },
+ {
+  "size": 256,
+  "batch": 64,
+  "zero_fraction": 0.9,
+  "seed": 0,
+  "nonzero": 6411,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 51288,
+   "compiled": 27696,
+   "compiled_mul": 52316
+  },
+  "microseconds": {
+   "dense_float": [
+    90.669,
+    91.619,
+    91.955
+   ],
+   "torch_events": [
+    547.345,
+    567.961,
+    599.22
+   ],
+   "compiled": [
+    41.501,
+    41.938,
+    42.113
+   ],
+   "compiled_mul": [
+    56.518,
+    57.08,
+    57.243
+   ]
+  },
+  "loops": {
+   "dense_float": 25,
+   "torch_events": 5,
+   "compiled": 51,
+   "compiled_mul": 36
+  }
+ },
+ {
+  "size": 256,
+  "batch": 64,
+  "zero_fraction": 0.9,
+  "seed": 1,
+  "nonzero": 6557,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 52456,
+   "compiled": 28280,
+   "compiled_mul": 53484
+  },
+  "microseconds": {
+   "dense_float": [
+    76.391,
+    77.214,
+    78.486
+   ],
+   "torch_events": [
+    574.086,
+    583.935,
+    612.995
+   ],
+   "compiled": [
+    51.205,
+    51.685,
+    51.942
+   ],
+   "compiled_mul": [
+    57.366,
+    57.914,
+    58.323
+   ]
+  },
+  "loops": {
+   "dense_float": 30,
+   "torch_events": 5,
+   "compiled": 41,
+   "compiled_mul": 36
+  }
+ },
+ {
+  "size": 256,
+  "batch": 64,
+  "zero_fraction": 0.9,
+  "seed": 2,
+  "nonzero": 6514,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 52112,
+   "compiled": 28108,
+   "compiled_mul": 53140
+  },
+  "microseconds": {
+   "dense_float": [
+    90.672,
+    91.405,
+    92.843
+   ],
+   "torch_events": [
+    563.546,
+    587.158,
+    625.734
+   ],
+   "compiled": [
+    49.097,
+    49.393,
+    49.745
+   ],
+   "compiled_mul": [
+    52.396,
+    52.923,
+    53.337
+   ]
+  },
+  "loops": {
+   "dense_float": 25,
+   "torch_events": 5,
+   "compiled": 43,
+   "compiled_mul": 40
+  }
+ },
+ {
+  "size": 256,
+  "batch": 64,
+  "zero_fraction": 0.9,
+  "seed": 3,
+  "nonzero": 6531,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 52248,
+   "compiled": 28176,
+   "compiled_mul": 53276
+  },
+  "microseconds": {
+   "dense_float": [
+    90.329,
+    91.712,
+    92.436
+   ],
+   "torch_events": [
+    563.406,
+    574.898,
+    603.846
+   ],
+   "compiled": [
+    58.584,
+    58.923,
+    59.256
+   ],
+   "compiled_mul": [
+    63.545,
+    64.042,
+    64.379
+   ]
+  },
+  "loops": {
+   "dense_float": 25,
+   "torch_events": 5,
+   "compiled": 36,
+   "compiled_mul": 31
+  }
+ },
+ {
+  "size": 256,
+  "batch": 64,
+  "zero_fraction": 0.9,
+  "seed": 4,
+  "nonzero": 6671,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 53368,
+   "compiled": 28736,
+   "compiled_mul": 54396
+  },
+  "microseconds": {
+   "dense_float": [
+    75.669,
+    76.238,
+    77.728
+   ],
+   "torch_events": [
+    561.454,
+    577.955,
+    611.28
+   ],
+   "compiled": [
+    53.363,
+    53.553,
+    54.073
+   ],
+   "compiled_mul": [
+    65.095,
+    65.466,
+    66.048
+   ]
+  },
+  "loops": {
+   "dense_float": 30,
+   "torch_events": 5,
+   "compiled": 40,
+   "compiled_mul": 29
+  }
+ },
+ {
+  "size": 256,
+  "batch": 64,
+  "zero_fraction": 0.99,
+  "seed": 0,
+  "nonzero": 635,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 5080,
+   "compiled": 4592,
+   "compiled_mul": 6108
+  },
+  "microseconds": {
+   "dense_float": [
+    90.322,
+    91.123,
+    91.572
+   ],
+   "torch_events": [
+    76.987,
+    78.837,
+    82.441
+   ],
+   "compiled": [
+    7.321,
+    7.387,
+    7.426
+   ],
+   "compiled_mul": [
+    7.14,
+    7.185,
+    7.243
+   ]
+  },
+  "loops": {
+   "dense_float": 25,
+   "torch_events": 31,
+   "compiled": 282,
+   "compiled_mul": 285
+  }
+ },
+ {
+  "size": 256,
+  "batch": 64,
+  "zero_fraction": 0.99,
+  "seed": 1,
+  "nonzero": 642,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 5136,
+   "compiled": 4620,
+   "compiled_mul": 6164
+  },
+  "microseconds": {
+   "dense_float": [
+    89.911,
+    90.975,
+    92.351
+   ],
+   "torch_events": [
+    79.137,
+    81.384,
+    85.697
+   ],
+   "compiled": [
+    7.269,
+    7.337,
+    7.386
+   ],
+   "compiled_mul": [
+    8.013,
+    8.069,
+    8.102
+   ]
+  },
+  "loops": {
+   "dense_float": 25,
+   "torch_events": 31,
+   "compiled": 278,
+   "compiled_mul": 255
+  }
+ },
+ {
+  "size": 256,
+  "batch": 64,
+  "zero_fraction": 0.99,
+  "seed": 2,
+  "nonzero": 684,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 5472,
+   "compiled": 4788,
+   "compiled_mul": 6500
+  },
+  "microseconds": {
+   "dense_float": [
+    90.616,
+    91.364,
+    92.494
+   ],
+   "torch_events": [
+    81.051,
+    83.752,
+    89.259
+   ],
+   "compiled": [
+    8.396,
+    8.461,
+    8.5
+   ],
+   "compiled_mul": [
+    7.994,
+    8.062,
+    8.093
+   ]
+  },
+  "loops": {
+   "dense_float": 25,
+   "torch_events": 30,
+   "compiled": 244,
+   "compiled_mul": 253
+  }
+ },
+ {
+  "size": 256,
+  "batch": 64,
+  "zero_fraction": 0.99,
+  "seed": 3,
+  "nonzero": 681,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 5448,
+   "compiled": 4776,
+   "compiled_mul": 6476
+  },
+  "microseconds": {
+   "dense_float": [
+    90.132,
+    91.391,
+    92.046
+   ],
+   "torch_events": [
+    81.151,
+    83.796,
+    88.287
+   ],
+   "compiled": [
+    7.617,
+    7.684,
+    7.736
+   ],
+   "compiled_mul": [
+    8.579,
+    8.649,
+    8.738
+   ]
+  },
+  "loops": {
+   "dense_float": 25,
+   "torch_events": 30,
+   "compiled": 267,
+   "compiled_mul": 236
+  }
+ },
+ {
+  "size": 256,
+  "batch": 64,
+  "zero_fraction": 0.99,
+  "seed": 4,
+  "nonzero": 669,
+  "weight_bytes": {
+   "dense_float": 262144,
+   "torch_events": 5352,
+   "compiled": 4728,
+   "compiled_mul": 6380
+  },
+  "microseconds": {
+   "dense_float": [
+    75.188,
+    75.98,
+    77.005
+   ],
+   "torch_events": [
+    79.797,
+    81.278,
+    85.466
+   ],
+   "compiled": [
+    8.318,
+    8.394,
+    8.434
+   ],
+   "compiled_mul": [
+    7.78,
+    7.848,
+    7.885
+   ]
+  },
+  "loops": {
+   "dense_float": 30,
+   "torch_events": 31,
+   "compiled": 245,
+   "compiled_mul": 259
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 1,
+  "zero_fraction": 0.3333333333333333,
+  "seed": 0,
+  "nonzero": 699447,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 5595576,
+   "compiled": 2805984,
+   "compiled_mul": 5599676
+  },
+  "microseconds": {
+   "dense_float": [
+    167.486,
+    172.525,
+    176.579
+   ],
+   "torch_events": [
+    43136.458,
+    43328.684,
+    43687.208
+   ],
+   "compiled": [
+    1608.414,
+    1620.742,
+    1631.871
+   ],
+   "compiled_mul": [
+    2349.565,
+    2376.099,
+    2415.132
+   ]
+  },
+  "loops": {
+   "dense_float": 15,
+   "torch_events": 1,
+   "compiled": 2,
+   "compiled_mul": 1
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 1,
+  "zero_fraction": 0.3333333333333333,
+  "seed": 1,
+  "nonzero": 698478,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 5587824,
+   "compiled": 2802108,
+   "compiled_mul": 5591924
+  },
+  "microseconds": {
+   "dense_float": [
+    166.251,
+    170.251,
+    173.625
+   ],
+   "torch_events": [
+    42510.135,
+    42689.726,
+    43201.025
+   ],
+   "compiled": [
+    1612.747,
+    1621.32,
+    1630.213
+   ],
+   "compiled_mul": [
+    2358.234,
+    2389.076,
+    2406.419
+   ]
+  },
+  "loops": {
+   "dense_float": 15,
+   "torch_events": 1,
+   "compiled": 2,
+   "compiled_mul": 1
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 1,
+  "zero_fraction": 0.3333333333333333,
+  "seed": 2,
+  "nonzero": 698773,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 5590184,
+   "compiled": 2803288,
+   "compiled_mul": 5594284
+  },
+  "microseconds": {
+   "dense_float": [
+    165.643,
+    168.43,
+    172.607
+   ],
+   "torch_events": [
+    42261.389,
+    42515.418,
+    42836.856
+   ],
+   "compiled": [
+    1608.747,
+    1615.248,
+    1623.958
+   ],
+   "compiled_mul": [
+    2347.82,
+    2376.234,
+    2390.104
+   ]
+  },
+  "loops": {
+   "dense_float": 15,
+   "torch_events": 1,
+   "compiled": 2,
+   "compiled_mul": 1
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 1,
+  "zero_fraction": 0.3333333333333333,
+  "seed": 3,
+  "nonzero": 699489,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 5595912,
+   "compiled": 2806152,
+   "compiled_mul": 5600012
+  },
+  "microseconds": {
+   "dense_float": [
+    171.819,
+    176.738,
+    181.079
+   ],
+   "torch_events": [
+    43351.245,
+    43824.556,
+    44404.224
+   ],
+   "compiled": [
+    1611.564,
+    1625.115,
+    1640.001
+   ],
+   "compiled_mul": [
+    2368.482,
+    2385.351,
+    2420.185
+   ]
+  },
+  "loops": {
+   "dense_float": 13,
+   "torch_events": 1,
+   "compiled": 2,
+   "compiled_mul": 1
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 1,
+  "zero_fraction": 0.3333333333333333,
+  "seed": 4,
+  "nonzero": 698422,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 5587376,
+   "compiled": 2801884,
+   "compiled_mul": 5591476
+  },
+  "microseconds": {
+   "dense_float": [
+    174.573,
+    177.463,
+    183.186
+   ],
+   "torch_events": [
+    42996.714,
+    43545.63,
+    44051.417
+   ],
+   "compiled": [
+    1615.811,
+    1631.249,
+    1640.747
+   ],
+   "compiled_mul": [
+    2370.304,
+    2390.292,
+    2410.18
+   ]
+  },
+  "loops": {
+   "dense_float": 14,
+   "torch_events": 1,
+   "compiled": 2,
+   "compiled_mul": 1
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 1,
+  "zero_fraction": 0.5,
+  "seed": 0,
+  "nonzero": 524380,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 4195040,
+   "compiled": 2105716,
+   "compiled_mul": 4199140
+  },
+  "microseconds": {
+   "dense_float": [
+    179.811,
+    185.195,
+    188.609
+   ],
+   "torch_events": [
+    32280.551,
+    32434.241,
+    32883.718
+   ],
+   "compiled": [
+    1220.231,
+    1228.792,
+    1239.898
+   ],
+   "compiled_mul": [
+    1763.074,
+    1778.798,
+    1790.549
+   ]
+  },
+  "loops": {
+   "dense_float": 14,
+   "torch_events": 1,
+   "compiled": 2,
+   "compiled_mul": 2
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 1,
+  "zero_fraction": 0.5,
+  "seed": 1,
+  "nonzero": 523513,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 4188104,
+   "compiled": 2102248,
+   "compiled_mul": 4192204
+  },
+  "microseconds": {
+   "dense_float": [
+    169.115,
+    172.229,
+    175.784
+   ],
+   "torch_events": [
+    32283.641,
+    32406.745,
+    32893.714
+   ],
+   "compiled": [
+    1213.465,
+    1218.845,
+    1228.721
+   ],
+   "compiled_mul": [
+    1748.359,
+    1766.127,
+    1775.213
+   ]
+  },
+  "loops": {
+   "dense_float": 13,
+   "torch_events": 1,
+   "compiled": 2,
+   "compiled_mul": 2
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 1,
+  "zero_fraction": 0.5,
+  "seed": 2,
+  "nonzero": 524555,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 4196440,
+   "compiled": 2106416,
+   "compiled_mul": 4200540
+  },
+  "microseconds": {
+   "dense_float": [
+    168.039,
+    174.252,
+    182.233
+   ],
+   "torch_events": [
+    33282.732,
+    33710.159,
+    34178.447
+   ],
+   "compiled": [
+    1222.915,
+    1238.492,
+    1258.859
+   ],
+   "compiled_mul": [
+    1767.25,
+    1796.066,
+    1810.824
+   ]
+  },
+  "loops": {
+   "dense_float": 15,
+   "torch_events": 1,
+   "compiled": 2,
+   "compiled_mul": 2
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 1,
+  "zero_fraction": 0.5,
+  "seed": 3,
+  "nonzero": 526191,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 4209528,
+   "compiled": 2112960,
+   "compiled_mul": 4213628
+  },
+  "microseconds": {
+   "dense_float": [
+    178.769,
+    183.618,
+    187.246
+   ],
+   "torch_events": [
+    32317.26,
+    32549.867,
+    33316.459
+   ],
+   "compiled": [
+    1221.731,
+    1227.865,
+    1234.866
+   ],
+   "compiled_mul": [
+    1771.876,
+    1793.488,
+    1802.268
+   ]
+  },
+  "loops": {
+   "dense_float": 14,
+   "torch_events": 1,
+   "compiled": 2,
+   "compiled_mul": 2
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 1,
+  "zero_fraction": 0.5,
+  "seed": 4,
+  "nonzero": 525040,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 4200320,
+   "compiled": 2108356,
+   "compiled_mul": 4204420
+  },
+  "microseconds": {
+   "dense_float": [
+    167.061,
+    175.084,
+    178.406
+   ],
+   "torch_events": [
+    31936.586,
+    32064.315,
+    32764.296
+   ],
+   "compiled": [
+    1216.99,
+    1229.568,
+    1242.927
+   ],
+   "compiled_mul": [
+    1758.157,
+    1769.008,
+    1781.823
+   ]
+  },
+  "loops": {
+   "dense_float": 14,
+   "torch_events": 1,
+   "compiled": 2,
+   "compiled_mul": 2
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 1,
+  "zero_fraction": 0.9,
+  "seed": 0,
+  "nonzero": 104937,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 839496,
+   "compiled": 427944,
+   "compiled_mul": 843596
+  },
+  "microseconds": {
+   "dense_float": [
+    164.173,
+    166.179,
+    169.504
+   ],
+   "torch_events": [
+    6616.702,
+    6667.736,
+    6788.235
+   ],
+   "compiled": [
+    258.43,
+    260.449,
+    263.009
+   ],
+   "compiled_mul": [
+    347.955,
+    352.422,
+    353.671
+   ]
+  },
+  "loops": {
+   "dense_float": 15,
+   "torch_events": 1,
+   "compiled": 9,
+   "compiled_mul": 6
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 1,
+  "zero_fraction": 0.9,
+  "seed": 1,
+  "nonzero": 104528,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 836224,
+   "compiled": 426308,
+   "compiled_mul": 840324
+  },
+  "microseconds": {
+   "dense_float": [
+    163.327,
+    164.618,
+    167.311
+   ],
+   "torch_events": [
+    6565.925,
+    6616.641,
+    6682.244
+   ],
+   "compiled": [
+    257.367,
+    259.037,
+    261.283
+   ],
+   "compiled_mul": [
+    346.85,
+    350.593,
+    352.928
+   ]
+  },
+  "loops": {
+   "dense_float": 15,
+   "torch_events": 1,
+   "compiled": 9,
+   "compiled_mul": 6
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 1,
+  "zero_fraction": 0.9,
+  "seed": 2,
+  "nonzero": 105138,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 841104,
+   "compiled": 428748,
+   "compiled_mul": 845204
+  },
+  "microseconds": {
+   "dense_float": [
+    162.37,
+    164.638,
+    168.472
+   ],
+   "torch_events": [
+    6528.434,
+    6562.169,
+    6670.878
+   ],
+   "compiled": [
+    256.988,
+    259.382,
+    261.29
+   ],
+   "compiled_mul": [
+    347.48,
+    351.002,
+    353.85
+   ]
+  },
+  "loops": {
+   "dense_float": 15,
+   "torch_events": 1,
+   "compiled": 9,
+   "compiled_mul": 6
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 1,
+  "zero_fraction": 0.9,
+  "seed": 3,
+  "nonzero": 105338,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 842704,
+   "compiled": 429548,
+   "compiled_mul": 846804
+  },
+  "microseconds": {
+   "dense_float": [
+    169.11,
+    172.926,
+    176.082
+   ],
+   "torch_events": [
+    6603.421,
+    6626.645,
+    6672.118
+   ],
+   "compiled": [
+    259.845,
+    261.756,
+    265.157
+   ],
+   "compiled_mul": [
+    348.286,
+    351.233,
+    354.118
+   ]
+  },
+  "loops": {
+   "dense_float": 14,
+   "torch_events": 1,
+   "compiled": 9,
+   "compiled_mul": 6
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 1,
+  "zero_fraction": 0.9,
+  "seed": 4,
+  "nonzero": 104454,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 835632,
+   "compiled": 426012,
+   "compiled_mul": 839732
+  },
+  "microseconds": {
+   "dense_float": [
+    161.898,
+    164.499,
+    166.435
+   ],
+   "torch_events": [
+    6560.362,
+    6599.959,
+    6718.795
+   ],
+   "compiled": [
+    257.509,
+    258.54,
+    260.514
+   ],
+   "compiled_mul": [
+    347.291,
+    350.539,
+    353.025
+   ]
+  },
+  "loops": {
+   "dense_float": 15,
+   "torch_events": 1,
+   "compiled": 9,
+   "compiled_mul": 6
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 1,
+  "zero_fraction": 0.99,
+  "seed": 0,
+  "nonzero": 10189,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 81512,
+   "compiled": 48952,
+   "compiled_mul": 85612
+  },
+  "microseconds": {
+   "dense_float": [
+    155.178,
+    157.554,
+    160.811
+   ],
+   "torch_events": [
+    668.557,
+    676.149,
+    710.128
+   ],
+   "compiled": [
+    18.47,
+    18.604,
+    18.792
+   ],
+   "compiled_mul": [
+    31.791,
+    32.108,
+    32.454
+   ]
+  },
+  "loops": {
+   "dense_float": 15,
+   "torch_events": 4,
+   "compiled": 114,
+   "compiled_mul": 65
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 1,
+  "zero_fraction": 0.99,
+  "seed": 1,
+  "nonzero": 10481,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 83848,
+   "compiled": 50120,
+   "compiled_mul": 87948
+  },
+  "microseconds": {
+   "dense_float": [
+    175.849,
+    177.064,
+    180.837
+   ],
+   "torch_events": [
+    692.936,
+    699.387,
+    710.599
+   ],
+   "compiled": [
+    19.607,
+    19.727,
+    19.917
+   ],
+   "compiled_mul": [
+    33.265,
+    33.557,
+    33.721
+   ]
+  },
+  "loops": {
+   "dense_float": 13,
+   "torch_events": 4,
+   "compiled": 108,
+   "compiled_mul": 62
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 1,
+  "zero_fraction": 0.99,
+  "seed": 2,
+  "nonzero": 10494,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 83952,
+   "compiled": 50172,
+   "compiled_mul": 88052
+  },
+  "microseconds": {
+   "dense_float": [
+    172.984,
+    175.633,
+    178.224
+   ],
+   "torch_events": [
+    697.857,
+    704.227,
+    727.042
+   ],
+   "compiled": [
+    19.366,
+    19.542,
+    19.682
+   ],
+   "compiled_mul": [
+    33.26,
+    33.533,
+    33.686
+   ]
+  },
+  "loops": {
+   "dense_float": 13,
+   "torch_events": 4,
+   "compiled": 110,
+   "compiled_mul": 62
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 1,
+  "zero_fraction": 0.99,
+  "seed": 3,
+  "nonzero": 10444,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 83552,
+   "compiled": 49972,
+   "compiled_mul": 87652
+  },
+  "microseconds": {
+   "dense_float": [
+    169.816,
+    175.462,
+    177.453
+   ],
+   "torch_events": [
+    681.701,
+    692.294,
+    721.052
+   ],
+   "compiled": [
+    19.345,
+    19.519,
+    19.775
+   ],
+   "compiled_mul": [
+    33.084,
+    33.418,
+    33.541
+   ]
+  },
+  "loops": {
+   "dense_float": 14,
+   "torch_events": 4,
+   "compiled": 110,
+   "compiled_mul": 62
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 1,
+  "zero_fraction": 0.99,
+  "seed": 4,
+  "nonzero": 10366,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 82928,
+   "compiled": 49660,
+   "compiled_mul": 87028
+  },
+  "microseconds": {
+   "dense_float": [
+    156.701,
+    162.982,
+    165.688
+   ],
+   "torch_events": [
+    684.155,
+    690.276,
+    714.864
+   ],
+   "compiled": [
+    19.097,
+    19.208,
+    19.397
+   ],
+   "compiled_mul": [
+    32.614,
+    32.924,
+    33.2
+   ]
+  },
+  "loops": {
+   "dense_float": 15,
+   "torch_events": 4,
+   "compiled": 111,
+   "compiled_mul": 63
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 64,
+  "zero_fraction": 0.3333333333333333,
+  "seed": 0,
+  "nonzero": 698599,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 5588792,
+   "compiled": 2802592,
+   "compiled_mul": 5592892
+  },
+  "microseconds": {
+   "dense_float": [
+    1501.236,
+    1520.953,
+    1538.824
+   ],
+   "torch_events": [
+    88716.786,
+    89571.28,
+    90933.726
+   ],
+   "compiled": [
+    7013.586,
+    7036.519,
+    7187.955
+   ],
+   "compiled_mul": [
+    6456.714,
+    6522.399,
+    6583.703
+   ]
+  },
+  "loops": {
+   "dense_float": 2,
+   "torch_events": 1,
+   "compiled": 1,
+   "compiled_mul": 1
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 64,
+  "zero_fraction": 0.3333333333333333,
+  "seed": 1,
+  "nonzero": 699299,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 5594392,
+   "compiled": 2805392,
+   "compiled_mul": 5598492
+  },
+  "microseconds": {
+   "dense_float": [
+    1509.138,
+    1527.078,
+    1548.385
+   ],
+   "torch_events": [
+    92358.367,
+    93866.34,
+    94790.427
+   ],
+   "compiled": [
+    5043.286,
+    5161.456,
+    5244.726
+   ],
+   "compiled_mul": [
+    5830.597,
+    5891.282,
+    6096.248
+   ]
+  },
+  "loops": {
+   "dense_float": 2,
+   "torch_events": 1,
+   "compiled": 1,
+   "compiled_mul": 1
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 64,
+  "zero_fraction": 0.3333333333333333,
+  "seed": 2,
+  "nonzero": 698964,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 5591712,
+   "compiled": 2804052,
+   "compiled_mul": 5595812
+  },
+  "microseconds": {
+   "dense_float": [
+    1502.108,
+    1515.726,
+    1551.103
+   ],
+   "torch_events": [
+    92251.408,
+    94418.727,
+    95554.603
+   ],
+   "compiled": [
+    5053.486,
+    5136.581,
+    5299.943
+   ],
+   "compiled_mul": [
+    6648.934,
+    6702.323,
+    6935.472
+   ]
+  },
+  "loops": {
+   "dense_float": 2,
+   "torch_events": 1,
+   "compiled": 1,
+   "compiled_mul": 1
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 64,
+  "zero_fraction": 0.3333333333333333,
+  "seed": 3,
+  "nonzero": 698754,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 5590032,
+   "compiled": 2803212,
+   "compiled_mul": 5594132
+  },
+  "microseconds": {
+   "dense_float": [
+    1513.656,
+    1528.755,
+    1549.672
+   ],
+   "torch_events": [
+    89867.306,
+    91232.865,
+    92945.091
+   ],
+   "compiled": [
+    6275.539,
+    6393.167,
+    6582.24
+   ],
+   "compiled_mul": [
+    7544.501,
+    7626.398,
+    7776.187
+   ]
+  },
+  "loops": {
+   "dense_float": 2,
+   "torch_events": 1,
+   "compiled": 1,
+   "compiled_mul": 1
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 64,
+  "zero_fraction": 0.3333333333333333,
+  "seed": 4,
+  "nonzero": 698378,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 5587024,
+   "compiled": 2801708,
+   "compiled_mul": 5591124
+  },
+  "microseconds": {
+   "dense_float": [
+    1540.031,
+    1551.62,
+    1567.295
+   ],
+   "torch_events": [
+    94844.8,
+    96393.87,
+    98006.781
+   ],
+   "compiled": [
+    7105.75,
+    7285.427,
+    7470.68
+   ],
+   "compiled_mul": [
+    6730.664,
+    6792.436,
+    6989.476
+   ]
+  },
+  "loops": {
+   "dense_float": 2,
+   "torch_events": 1,
+   "compiled": 1,
+   "compiled_mul": 1
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 64,
+  "zero_fraction": 0.5,
+  "seed": 0,
+  "nonzero": 525004,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 4200032,
+   "compiled": 2108212,
+   "compiled_mul": 4204132
+  },
+  "microseconds": {
+   "dense_float": [
+    1523.647,
+    1553.767,
+    1576.09
+   ],
+   "torch_events": [
+    68808.103,
+    69819.689,
+    71268.886
+   ],
+   "compiled": [
+    5465.744,
+    5487.821,
+    5595.997
+   ],
+   "compiled_mul": [
+    4940.367,
+    4956.993,
+    5020.054
+   ]
+  },
+  "loops": {
+   "dense_float": 2,
+   "torch_events": 1,
+   "compiled": 1,
+   "compiled_mul": 1
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 64,
+  "zero_fraction": 0.5,
+  "seed": 1,
+  "nonzero": 524138,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 4193104,
+   "compiled": 2104748,
+   "compiled_mul": 4197204
+  },
+  "microseconds": {
+   "dense_float": [
+    1507.36,
+    1518.807,
+    1532.985
+   ],
+   "torch_events": [
+    69719.826,
+    70093.679,
+    71157.465
+   ],
+   "compiled": [
+    4631.99,
+    4675.695,
+    4710.673
+   ],
+   "compiled_mul": [
+    4875.477,
+    4912.066,
+    4980.105
+   ]
+  },
+  "loops": {
+   "dense_float": 2,
+   "torch_events": 1,
+   "compiled": 1,
+   "compiled_mul": 1
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 64,
+  "zero_fraction": 0.5,
+  "seed": 2,
+  "nonzero": 524630,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 4197040,
+   "compiled": 2106716,
+   "compiled_mul": 4201140
+  },
+  "microseconds": {
+   "dense_float": [
+    1504.068,
+    1516.586,
+    1531.367
+   ],
+   "torch_events": [
+    66617.175,
+    67397.068,
+    68172.489
+   ],
+   "compiled": [
+    5442.923,
+    5499.935,
+    5583.429
+   ],
+   "compiled_mul": [
+    4902.331,
+    4946.203,
+    5074.867
+   ]
+  },
+  "loops": {
+   "dense_float": 2,
+   "torch_events": 1,
+   "compiled": 1,
+   "compiled_mul": 1
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 64,
+  "zero_fraction": 0.5,
+  "seed": 3,
+  "nonzero": 524235,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 4193880,
+   "compiled": 2105136,
+   "compiled_mul": 4197980
+  },
+  "microseconds": {
+   "dense_float": [
+    1270.981,
+    1298.088,
+    1336.584
+   ],
+   "torch_events": [
+    68805.239,
+    69512.922,
+    70162.285
+   ],
+   "compiled": [
+    3872.275,
+    3936.452,
+    3983.844
+   ],
+   "compiled_mul": [
+    4971.085,
+    5011.12,
+    5025.393
+   ]
+  },
+  "loops": {
+   "dense_float": 2,
+   "torch_events": 1,
+   "compiled": 1,
+   "compiled_mul": 1
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 64,
+  "zero_fraction": 0.5,
+  "seed": 4,
+  "nonzero": 524137,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 4193096,
+   "compiled": 2104744,
+   "compiled_mul": 4197196
+  },
+  "microseconds": {
+   "dense_float": [
+    1487.353,
+    1525.774,
+    1535.076
+   ],
+   "torch_events": [
+    69342.059,
+    69862.72,
+    70669.924
+   ],
+   "compiled": [
+    4669.383,
+    4701.712,
+    4768.495
+   ],
+   "compiled_mul": [
+    5579.452,
+    5631.882,
+    5692.062
+   ]
+  },
+  "loops": {
+   "dense_float": 2,
+   "torch_events": 1,
+   "compiled": 1,
+   "compiled_mul": 1
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 64,
+  "zero_fraction": 0.9,
+  "seed": 0,
+  "nonzero": 105302,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 842416,
+   "compiled": 429404,
+   "compiled_mul": 846516
+  },
+  "microseconds": {
+   "dense_float": [
+    1487.937,
+    1498.378,
+    1519.152
+   ],
+   "torch_events": [
+    9908.225,
+    10090.702,
+    10315.614
+   ],
+   "compiled": [
+    760.873,
+    767.858,
+    783.355
+   ],
+   "compiled_mul": [
+    1017.848,
+    1020.226,
+    1026.311
+   ]
+  },
+  "loops": {
+   "dense_float": 2,
+   "torch_events": 1,
+   "compiled": 3,
+   "compiled_mul": 3
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 64,
+  "zero_fraction": 0.9,
+  "seed": 1,
+  "nonzero": 104989,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 839912,
+   "compiled": 428152,
+   "compiled_mul": 844012
+  },
+  "microseconds": {
+   "dense_float": [
+    1482.605,
+    1508.627,
+    1525.494
+   ],
+   "torch_events": [
+    10858.854,
+    11133.29,
+    11438.373
+   ],
+   "compiled": [
+    924.067,
+    930.65,
+    935.211
+   ],
+   "compiled_mul": [
+    1124.044,
+    1130.356,
+    1138.379
+   ]
+  },
+  "loops": {
+   "dense_float": 2,
+   "torch_events": 1,
+   "compiled": 3,
+   "compiled_mul": 2
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 64,
+  "zero_fraction": 0.9,
+  "seed": 2,
+  "nonzero": 105267,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 842136,
+   "compiled": 429264,
+   "compiled_mul": 846236
+  },
+  "microseconds": {
+   "dense_float": [
+    1256.352,
+    1277.322,
+    1306.529
+   ],
+   "torch_events": [
+    9814.175,
+    10032.124,
+    10293.381
+   ],
+   "compiled": [
+    917.927,
+    924.87,
+    928.471
+   ],
+   "compiled_mul": [
+    1115.914,
+    1126.519,
+    1132.791
+   ]
+  },
+  "loops": {
+   "dense_float": 2,
+   "torch_events": 1,
+   "compiled": 3,
+   "compiled_mul": 2
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 64,
+  "zero_fraction": 0.9,
+  "seed": 3,
+  "nonzero": 105370,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 842960,
+   "compiled": 429676,
+   "compiled_mul": 847060
+  },
+  "microseconds": {
+   "dense_float": [
+    1485.192,
+    1494.353,
+    1518.61
+   ],
+   "torch_events": [
+    9900.241,
+    10024.571,
+    10298.042
+   ],
+   "compiled": [
+    909.434,
+    914.67,
+    920.022
+   ],
+   "compiled_mul": [
+    874.161,
+    878.776,
+    883.889
+   ]
+  },
+  "loops": {
+   "dense_float": 2,
+   "torch_events": 1,
+   "compiled": 3,
+   "compiled_mul": 3
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 64,
+  "zero_fraction": 0.9,
+  "seed": 4,
+  "nonzero": 105031,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 840248,
+   "compiled": 428320,
+   "compiled_mul": 844348
+  },
+  "microseconds": {
+   "dense_float": [
+    1487.594,
+    1512.117,
+    1539.612
+   ],
+   "torch_events": [
+    10048.045,
+    10306.79,
+    10581.819
+   ],
+   "compiled": [
+    742.078,
+    745.402,
+    752.141
+   ],
+   "compiled_mul": [
+    1008.879,
+    1012.633,
+    1021.848
+   ]
+  },
+  "loops": {
+   "dense_float": 2,
+   "torch_events": 1,
+   "compiled": 3,
+   "compiled_mul": 3
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 64,
+  "zero_fraction": 0.99,
+  "seed": 0,
+  "nonzero": 10379,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 83032,
+   "compiled": 49712,
+   "compiled_mul": 87132
+  },
+  "microseconds": {
+   "dense_float": [
+    1457.226,
+    1479.49,
+    1501.167
+   ],
+   "torch_events": [
+    1014.359,
+    1038.602,
+    1085.583
+   ],
+   "compiled": [
+    95.328,
+    95.96,
+    96.986
+   ],
+   "compiled_mul": [
+    115.5,
+    116.427,
+    121.394
+   ]
+  },
+  "loops": {
+   "dense_float": 2,
+   "torch_events": 3,
+   "compiled": 23,
+   "compiled_mul": 18
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 64,
+  "zero_fraction": 0.99,
+  "seed": 1,
+  "nonzero": 10507,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 84056,
+   "compiled": 50224,
+   "compiled_mul": 88156
+  },
+  "microseconds": {
+   "dense_float": [
+    1498.184,
+    1517.568,
+    1537.227
+   ],
+   "torch_events": [
+    1047.559,
+    1075.185,
+    1106.336
+   ],
+   "compiled": [
+    97.349,
+    98.436,
+    100.799
+   ],
+   "compiled_mul": [
+    95.264,
+    98.106,
+    102.647
+   ]
+  },
+  "loops": {
+   "dense_float": 2,
+   "torch_events": 3,
+   "compiled": 22,
+   "compiled_mul": 22
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 64,
+  "zero_fraction": 0.99,
+  "seed": 2,
+  "nonzero": 10650,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 85200,
+   "compiled": 50796,
+   "compiled_mul": 89300
+  },
+  "microseconds": {
+   "dense_float": [
+    1255.453,
+    1277.445,
+    1300.031
+   ],
+   "torch_events": [
+    1022.941,
+    1042.357,
+    1073.57
+   ],
+   "compiled": [
+    83.873,
+    84.473,
+    85.177
+   ],
+   "compiled_mul": [
+    105.948,
+    107.133,
+    108.388
+   ]
+  },
+  "loops": {
+   "dense_float": 2,
+   "torch_events": 3,
+   "compiled": 26,
+   "compiled_mul": 20
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 64,
+  "zero_fraction": 0.99,
+  "seed": 3,
+  "nonzero": 10548,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 84384,
+   "compiled": 50388,
+   "compiled_mul": 88484
+  },
+  "microseconds": {
+   "dense_float": [
+    1481.259,
+    1500.749,
+    1521.542
+   ],
+   "torch_events": [
+    1018.472,
+    1053.678,
+    1081.789
+   ],
+   "compiled": [
+    82.834,
+    83.736,
+    84.269
+   ],
+   "compiled_mul": [
+    105.147,
+    105.909,
+    106.949
+   ]
+  },
+  "loops": {
+   "dense_float": 2,
+   "torch_events": 3,
+   "compiled": 26,
+   "compiled_mul": 21
+  }
+ },
+ {
+  "size": 1024,
+  "batch": 64,
+  "zero_fraction": 0.99,
+  "seed": 4,
+  "nonzero": 10570,
+  "weight_bytes": {
+   "dense_float": 4194304,
+   "torch_events": 84560,
+   "compiled": 50476,
+   "compiled_mul": 88660
+  },
+  "microseconds": {
+   "dense_float": [
+    1470.531,
+    1486.68,
+    1498.212
+   ],
+   "torch_events": [
+    999.492,
+    1033.464,
+    1066.666
+   ],
+   "compiled": [
+    83.382,
+    84.329,
+    85.156
+   ],
+   "compiled_mul": [
+    105.055,
+    106.196,
+    107.848
+   ]
+  },
+  "loops": {
+   "dense_float": 2,
+   "torch_events": 3,
+   "compiled": 26,
+   "compiled_mul": 20
+  }
+ }
+]
